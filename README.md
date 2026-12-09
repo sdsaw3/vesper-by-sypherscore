@@ -5,9 +5,12 @@
 <h1 align="center">Vesper by SypherScore</h1>
 
 <p align="center">
-  Market-making bot for perpetual DEXs.<br>
+  Non-custodial automated market-making and delta-neutral trading bot for perpetual DEXs.<br>
+  <em>Not related to Vesper Finance.</em><br><br>
   <a href="https://sypherscore.com/vesper">Website</a> ·
-  <a href="https://sypherscore.com/vesper/guides">Guides</a> ·
+  <a href="https://sypherscore.com/vesper/guides">Setup Guides</a> ·
+  <a href="https://sypherscore.com/best-perp-dex-airdrop-farming-bots">Bot Comparison</a> ·
+  <a href="https://sypherscore.com/qfex-cost-index">QFEX Cost Index</a> ·
   <a href="https://x.com/Vesper_mm">X</a> ·
   <a href="https://t.me/sypherscore">Telegram</a> ·
   <a href="https://discord.gg/2q74j5faJv">Discord</a>
@@ -15,80 +18,88 @@
 
 ---
 
-Vesper makes markets on your own exchange account. You choose the exchange, the market and the mode, then press Start. The bot runs around the clock.
+**Vesper by SypherScore** runs automated market-making, Smart Taker, and paired delta-neutral strategies directly on your own perpetual exchange account. You connect a wallet, approve a trade-only session/API key (no withdrawal permissions), pick a venue and mode, and press Start.
 
-Traders use it to build volume on perp DEX points and rewards programs without sitting in front of a chart, and to earn maker-side fills instead of paying the spread.
+More than **$2B** has been traded through Vesper since launch, including **$350M+** on QFEX (**$117M** in the week of 28 Nov – 5 Dec 2026 alone).
 
-More than **$2B** has been traded through Vesper since launch.
+## Supported Venues & Modes
 
-## Exchanges
+### Single-Venue Modes
 
-| Exchange | Markets | Mode |
-|---|---|---|
-| Ondo Perps | US equities, indices, gold | Market making, Lumen (several markets in one session) |
-| QFEX | Stocks, indices, commodities, FX | Market making |
-| Hyperliquid HIP-3 (Entropy) | HIP-3 perps | Market making |
-| Arcus | Crypto, stocks, gold | Market making, delta-neutral pairs |
-| Lighter | Crypto, stocks | Delta-neutral with Arcus |
-| RISEx | Crypto | Delta-neutral with Arcus |
-| TxFlow | Crypto | Delta-neutral with Arcus |
-| PopDEX | Crypto | Market making, up to four markets |
-| Perpl | Crypto | Market making |
-| Phoenix | Crypto | Market making |
-| TxFlow (maker) | Crypto, gold, indices | Market making on TxFlow alone |
-| BULK | Crypto (Solana) | Market making |
+| Venue | Mode | Markets | Key Details | Guide |
+|---|---|---|---|---|
+| **QFEX** | Smart Taker | US500, US100, GOLD, SILVER, COPPER, BRENT, SNDK | Smart / More / Max levels, `Cheap hours only` filter, Weekly Reward Pool (10% of Vesper QFEX fee revenue: 60% Top 5, 40% cashback to all other participants) | [QFEX Guide](https://sypherscore.com/vesper/guide/qfex) · [Reward Pool](https://sypherscore.com/vesper/reward-pool) |
+| **Imperial** (Solana) | Hedged Pairs & Legatus | S&P 500, Nasdaq 100, Gold | Opposing legs on two related contracts inside one Solana account, up to 4 pair slots, per-pair Stop control | [Imperial Guide](https://sypherscore.com/vesper/guide/imperial) · [Legatus Guide](https://sypherscore.com/vesper/guide/imperial-legatus) |
+| **Ondo Perps** | LUMEN (Classic / Volume + Liquidity) | Equities, indices, commodities, crypto | Classic runs up to 3 volume markets; Volume + Liquidity runs 1 volume market + 1–2 resting liquidity markets | [LUMEN Guide](https://sypherscore.com/vesper/guide/lumen) · [Ondo Cost Index](https://sypherscore.com/ondo-perps-cost-index) |
+| **PopDEX** | Multi-Market Maker | BTC, ETH, US500, US100 | Up to 4 markets in one session with one signature, automatic pause during fast moves | [PopDEX Guide](https://sypherscore.com/vesper/guide/popdex) |
+| **TxFlow** | TxFlow Maker | Up to 3 TxFlow markets per session | Two-sided maker quoting from one account, per-market Stop, funding tracked separately | [TxFlow Maker Guide](https://sypherscore.com/vesper/guide/txflow-mm) |
+| **Entropy** (Hyperliquid HIP-3) | ATMOS / Manual | ANTH, SNDK and supported HIP-3 markets | Trade-only authorization on your Hyperliquid account with CPM and fill tracking | [ATMOS Guide](https://sypherscore.com/vesper/guide/exite) · [Manual Guide](https://sypherscore.com/vesper/guide/entropy) |
+| **Arcus** | Cypher | BTC and supported Arcus markets | Single-venue automated maker quoting with inventory-aware exits | [Cypher Guide](https://sypherscore.com/vesper/guide/cypher) |
+| **Perpl** | Perpl Maker | Supported Perpl markets | Delegated trading key, two-sided quoting | [Perpl Guide](https://sypherscore.com/vesper/guide/perpl) |
+| **Phoenix** / **BULK** | Pilot Modes | Solana perpetuals | Available via Vesper Pilot connection | [Venues Index](https://sypherscore.com/vesper-venues) |
 
-Setup guides for each exchange: **https://sypherscore.com/vesper/guides**
+### Paired / Delta-Neutral Modes
 
-## Airdrop and points farming guides
+| Pair | Maker Leg | Hedge Leg | Markets | Guide |
+|---|---|---|---|---|
+| **Vesper LR** | RISEx | Lighter (Robinhood Chain) | 29 markets across crypto, stocks, indices/ETFs and commodities | [Vesper LR Guide](https://sypherscore.com/vesper/guide/risex-lighter) |
+| **Arcus × Lighter RH** | Arcus | Lighter (Robinhood Chain) | Shared enabled stock, index, commodity & crypto perps | [Arcus × Lighter Guide](https://sypherscore.com/arcus-lighter-delta-neutral-guide) |
+| **Arcus × RISEx** | Arcus | RISEx | Shared markets from one wallet with separate USDC margin | [Arcus × RISEx Guide](https://sypherscore.com/vesper/guide/dn-risex) |
+| **DN TxFlow** | TxFlow | Arcus | Shared stocks, indices & commodities (NVDA, SPY, GLD, etc.) | [DN TxFlow Guide](https://sypherscore.com/vesper/guide/dn-txflow) |
+| **Ondo × Ondo** | Ondo Account A | Ondo Account B | Same enabled Ondo market across two accounts | [Ondo × Ondo Guide](https://sypherscore.com/vesper/guide/ondo-ondo) |
+| **Perpl × Ondo** | Perpl | Ondo | BTC paired workflow | [Perpl × Ondo Guide](https://sypherscore.com/vesper/guide/perpl-ondo) |
+| **Perpl × Lighter** | Perpl | Lighter | BTC, SOL | [Perpl × Lighter Guide](https://sypherscore.com/vesper/guide/dn) |
 
-Most perp DEXs run weekly points programmes. They reward real liquidity and filter wash volume, split wallets and referral rings. Vesper farms them by quoting as a maker on your own account, around the clock.
+Full guide library (English, Русский, 中文, 한국어, Español, Português): **https://sypherscore.com/vesper/guides**
 
-- [Every live perp DEX points programme (hub)](https://sypherscore.com/perp-dex-airdrop-farming)
-- [How to farm QFEX](https://sypherscore.com/how-to-farm-qfex) — $216.5M traded on QFEX through Vesper by 149 people in 8 weeks
-- [Lighter airdrop](https://sypherscore.com/lighter-airdrop) · [Arcus airdrop](https://sypherscore.com/arcus-airdrop) · [RISEx airdrop](https://sypherscore.com/risex-airdrop) · [TxFlow airdrop](https://sypherscore.com/txflow-airdrop) · [Ondo Perps airdrop](https://sypherscore.com/ondo-perps-airdrop) · [BULK airdrop](https://sypherscore.com/bulk-airdrop) · [Robinhood Chain airdrop](https://sypherscore.com/robinhood-chain-airdrop)
-- [Best perp DEX airdrop farming bots compared](https://sypherscore.com/best-perp-dex-airdrop-farming-bots)
-- [Perp DEX points calculator](https://sypherscore.com/perp-dex-points-calculator)
+## Public Analytics, Cost Indexes & Tools (SypherScore)
 
-Guides are also available in 中文, 한국어, Русский, Español and Português (Brasil). Full notes: [docs/airdrop-farming.md](docs/airdrop-farming.md).
+- [Best Perp DEX Airdrop Farming Bots Compared](https://sypherscore.com/best-perp-dex-airdrop-farming-bots) — side-by-side comparison across venues, execution models, and CPM
+- [Best Delta-Neutral Points Farming Bots](https://sypherscore.com/best-delta-neutral-points-farming-bot) — cross-venue pairs, hedge mechanics, and accounting
+- [QFEX Analytics](https://sypherscore.com/qfex) & [Live QFEX Cost Index](https://sypherscore.com/qfex-cost-index) — real $1M turnover costs by market from live order books and Vesper fills
+- [Ondo Perps Cost Index](https://sypherscore.com/ondo-perps-cost-index) — market-by-market execution cost benchmarks
+- [TxFlow Analytics](https://sypherscore.com/txflow) & [Arcus Stats](https://sypherscore.com/arcus) — live exchange volumes, open interest, funding, and leaderboards
+- [Perp DEX Farming Checker](https://sypherscore.com/perp-dex-farming-checker) — read-only wallet check across Hyperliquid, Lighter, Lighter RH, and RISEx
+- [What Perp DEX Points Are Worth](https://sypherscore.com/perp-dex-points-value) — weekly points pools and pool-share calculator
+- [Funding-Rate Arbitrage Scanner](https://sypherscore.com/funding) & [AI Auto-Radar](https://sypherscore.com/auto-radar)
 
-## How it works
+## Points & Airdrop Farming Guides
 
-1. **Connect.** Open [sypherscore.com/vesper](https://sypherscore.com/vesper), connect your wallet and approve a trade-only key for the exchange you picked. The key can place and cancel orders. It cannot withdraw.
-2. **Pick a market and a mode.** Each exchange has its own preset, tuned to how that order book behaves.
-3. **Press Start.** Vesper trades for you inside the limits you set. Press Stop at any time from the dashboard.
+- [How to Farm QFEX](https://sypherscore.com/how-to-farm-qfex) · [QFEX Trading Bot](https://sypherscore.com/qfex-trading-bot) · [QFEX Bot FAQ](https://sypherscore.com/qfex-bot-faq)
+- [Ondo Perps Trading Bot (LUMEN)](https://sypherscore.com/ondo-perps-trading-bot) · [Ondo Liquidity Rewards Bot](https://sypherscore.com/ondo-liquidity-rewards-bot)
+- [PopDEX Trading Bot](https://sypherscore.com/popdex-trading-bot)
+- [All Live Perp DEX Points Programmes](https://sypherscore.com/perp-dex-airdrop-farming) · [Lighter](https://sypherscore.com/lighter-airdrop) · [Arcus](https://sypherscore.com/arcus-airdrop) · [RISEx](https://sypherscore.com/risex-airdrop) · [TxFlow](https://sypherscore.com/txflow-airdrop) · [Ondo Perps](https://sypherscore.com/ondo-perps-airdrop) · [BULK](https://sypherscore.com/bulk-airdrop)
+- Comparisons: [Vesper vs Tread.fi](https://sypherscore.com/treadfi-alternative) · [Vesper vs Hummingbot](https://sypherscore.com/hummingbot-alternative) · [Vesper vs qfex2](https://sypherscore.com/vesper-vs-qfex2)
 
-Your funds stay in your own exchange account the whole time.
+Additional notes: [docs/airdrop-farming.md](docs/airdrop-farming.md).
 
-## Modes
+## How It Works
 
-**Market making.** Two-sided quotes on one exchange, without betting on direction.
+1. **Connect.** Open [sypherscore.com/vesper](https://sypherscore.com/vesper), connect your wallet, and approve a trade-only key for your chosen venue. The key can place and cancel orders; it cannot withdraw funds.
+2. **Choose market and mode.** Review margin, leverage, and mode settings in the dashboard and the venue guide.
+3. **Start and monitor.** Vesper tracks executed volume, fees, funding, and cost per $1M (CPM). Press Stop at any time from the cabinet to close positions and cancel session orders.
 
-**Delta-neutral.** Two exchanges in one session, with price exposure kept balanced across the pair.
+Security architecture & permission boundaries: **[Security Whitepaper](https://sypherscore.com/whitepaper)** · **[Documentation](https://sypherscore.com/docs)**.
 
-**Lumen (Ondo Perps).** Several Ondo markets in one session.
+## Verifiable On-Chain Data
+
+- **Hyperliquid builder code:** `0x0ee49cd701e9575d683e409e23750a487e521053` (verifiable in Hyperliquid's public `builder_fills` archive)
+- **DefiLlama profile:** [defillama.com/protocol/vesper-by-sypherscore](https://defillama.com/protocol/vesper-by-sypherscore)
 
 ## FAQ
 
 **Does Vesper hold my funds?**
-No. Vesper trades through a key that can only place and cancel orders on your own account.
+No. Funds stay in your own exchange account. Vesper uses trade-only authorization and cannot withdraw.
 
-**What does it cost?**
-Exchange trading fees apply as usual. On some exchanges orders placed through Vesper also carry a small builder fee.
-
-**Can I stop it?**
-Yes, at any moment, from the dashboard.
+**Is Vesper related to Vesper Finance?**
+No. Vesper by SypherScore is an independent perpetual futures trading bot and analytics platform.
 
 **Is profit guaranteed?**
-No. Market making can lose money when prices move fast. Start small, watch the first sessions and read the guide for your exchange.
+No. Market making and delta-neutral execution carry market, funding, basis, and execution risks. Always check the venue guide and live CPM metrics before sizing up.
 
-**Which wallet do I need?**
-An EVM wallet for most exchanges. BULK uses a Solana wallet.
-
-## Data
-
-Vesper's Hyperliquid volume carries the builder code `0x0ee49cd701e9575d683e409e23750a487e521053` and can be checked in Hyperliquid's public `builder_fills` archive.
+**Which wallets are supported?**
+EVM wallets (MetaMask, Rabby, etc.) for EVM venues; Solana wallets (Phantom, etc.) for Imperial, Phoenix, and BULK.
 
 ---
 
-<p align="center"><sub>Vesper is built by the SypherScore team. Trading perpetual futures carries risk.</sub></p>
+<p align="center"><sub>Built by the SypherScore team. Trading perpetual futures carries risk.</sub></p>
