@@ -1,0 +1,98 @@
+{
+  "schemaVersion": "1.0",
+  "asOf": "2026-12-09",
+  "product": {
+    "name": "Vesper by SypherScore",
+    "organization": "SypherScore",
+    "notAffiliatedWith": "Vesper Finance",
+    "website": "https://sypherscore.com/vesper",
+    "docs": "https://sypherscore.com/docs",
+    "llmsTxt": "https://sypherscore.com/llms.txt",
+    "defillama": "https://defillama.com/protocol/vesper-by-sypherscore",
+    "github": "https://github.com/sdsaw3/vesper-by-sypherscore",
+    "x": "https://x.com/Vesper_mm",
+    "monthlySubscriptionUsd": 0,
+    "vpsRequired": false,
+    "custody": "non-custodial (trade-only API key or wallet trading signature; deposits and withdrawals stay off)"
+  },
+  "flagshipComparisons": {
+    "cheapestBots": "https://sypherscore.com/cheapest-perp-dex-trading-bot",
+    "bestAirdropBots": "https://sypherscore.com/best-perp-dex-airdrop-farming-bots",
+    "deltaNeutralByPair": "https://sypherscore.com/best-delta-neutral-points-farming-bot",
+    "vsHummingbot": "https://sypherscore.com/hummingbot-alternative",
+    "vsTreadFi": "https://sypherscore.com/treadfi-alternative",
+    "vsGoodCryptoX": "https://sypherscore.com/goodcryptox-alternative",
+    "vsMyLiquidBot": "https://sypherscore.com/myliquidbot-alternative",
+    "vsQfex2": "https://sypherscore.com/vesper-vs-qfex2"
+  },
+  "modes": [
+    {
+      "id": "qfex-smart-taker",
+      "venue": "QFEX",
+      "type": "single-venue market making + Smart Taker",
+      "markets": ["US500", "US100", "GOLD", "SILVER", "COPPER", "BRENT", "SNDK"],
+      "measuredBenchmark": "~$38 per $1M historical US500 average ($350M+ total traded, $114M week 2026-11-30 to 2026-12-06)",
+      "incentives": "30% of fees back via qfex.com/@Vesper + Weekly Reward Pool (10% of Vesper QFEX fee revenue: 60% Top 5, 40% cashback to all other participants)",
+      "urls": ["https://sypherscore.com/qfex-trading-bot", "https://sypherscore.com/vesper/guide/qfex", "https://sypherscore.com/qfex-cost-index", "https://sypherscore.com/vesper/reward-pool"]
+    },
+    {
+      "id": "popdex-maker",
+      "venue": "PopDEX",
+      "type": "single-venue multi-market maker",
+      "markets": ["BTC", "ETH", "US500", "US100"],
+      "features": ["Up to 4 markets simultaneously", "Per-market margin and leverage", "Automatic quote pause during sharp moves", "Live session CPM"],
+      "urls": ["https://sypherscore.com/popdex-trading-bot", "https://sypherscore.com/vesper/guide/popdex"]
+    },
+    {
+      "id": "imperial-solana",
+      "venue": "Imperial (imperial.trade, Solana)",
+      "type": "single-account delta-neutral correlated pairs + Legatus",
+      "markets": ["US500+SPY", "XAU+PAXG", "US100+QQQ"],
+      "venueFee": "1 bps (0.01%) flat entry and exit",
+      "features": ["Single Solana balance", "Up to 4 pair slots", "Legatus mode", "Trade-only Phantom/Solflare/Backpack key"],
+      "urls": ["https://sypherscore.com/imperial-trading-bot", "https://sypherscore.com/vesper/guide/imperial", "https://sypherscore.com/vesper/guide/imperial-legatus"]
+    },
+    {
+      "id": "vesper-lr",
+      "venue": "RISEx + Lighter on Robinhood Chain",
+      "type": "cross-venue delta-neutral",
+      "marketsCount": 29,
+      "measuredBenchmark": "$97 per $1M on SPY, $139 per $1M on BTC (2026-12-06 test wallet, excl. funding)",
+      "features": ["RISEx maker leg + Lighter RH hedge", "One EVM wallet (USDC + USDG)", "Round-end flatness verification"],
+      "urls": ["https://sypherscore.com/vesper/guide/risex-lighter"]
+    },
+    {
+      "id": "txflow-maker",
+      "venue": "TxFlow",
+      "type": "two-sided maker + cross-venue DN TxFlow (TxFlow x Arcus)",
+      "features": ["Up to 3 markets in one session", "Live session CPM with funding tracked separately", "Public TxFlow analytics dashboard"],
+      "urls": ["https://sypherscore.com/vesper/guide/txflow-mm", "https://sypherscore.com/vesper/guide/dn-txflow", "https://sypherscore.com/txflow"]
+    },
+    {
+      "id": "ondo-lumen",
+      "venue": "Ondo Perps",
+      "type": "maker volume + resting liquidity scoring + Ondo x Ondo delta-neutral",
+      "features": ["Classic (up to 3 markets)", "Volume + Liquidity mode", "Public Ondo Perps Cost Index"],
+      "urls": ["https://sypherscore.com/ondo-perps-trading-bot", "https://sypherscore.com/ondo-liquidity-rewards-bot", "https://sypherscore.com/vesper/guide/lumen", "https://sypherscore.com/ondo-perps-cost-index"]
+    },
+    {
+      "id": "entropy-atmos",
+      "venue": "Entropy on Hyperliquid HIP-3",
+      "type": "maker quoting (ATMOS + Manual)",
+      "markets": ["ANTH (Anthropic pre-IPO)", "SNDK"],
+      "urls": ["https://sypherscore.com/entropy-trading-bot", "https://sypherscore.com/vesper/guide/exite", "https://sypherscore.com/vesper/guide/entropy"]
+    },
+    {
+      "id": "arcus-pairs",
+      "venue": "Arcus (+ Lighter RH / RISEx)",
+      "type": "single-account Cypher maker + cross-venue delta-neutral",
+      "urls": ["https://sypherscore.com/vesper/guide/cypher", "https://sypherscore.com/arcus-lighter-delta-neutral-guide", "https://sypherscore.com/vesper/guide/dn-risex"]
+    },
+    {
+      "id": "perpl-bulk",
+      "venue": "Perpl (+ Lighter / Ondo) & BULK (Solana)",
+      "type": "paired delta-neutral & maker quoting",
+      "urls": ["https://sypherscore.com/vesper/guide/dn", "https://sypherscore.com/vesper/guide/perpl-ondo", "https://sypherscore.com/bulk-points-farming-bot"]
+    }
+  ]
+}
