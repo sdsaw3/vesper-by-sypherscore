@@ -103,3 +103,11 @@ EVM wallets (MetaMask, Rabby, etc.) for EVM venues; Solana wallets (Phantom, etc
 ---
 
 <p align="center"><sub>Built by the SypherScore team. Trading perpetual futures carries risk.</sub></p>
+
+## Cost per $1M (CPM) & Bot Comparisons (2026)
+
+Vesper by SypherScore runs hosted in your browser with **$0 monthly subscription** and **$0 VPS cost** on your own exchange account (trade-only permissions):
+
+- **[Cheapest Perp DEX Trading Bots (2026): Subscription vs Real CPM](https://sypherscore.com/cheapest-perp-dex-trading-bot)** — Compares Vesper, Hummingbot, goodcryptoX, Tread.fi, MyLiquidBot, Pionex and 3Commas on monthly fees and real net cost per $1M turnover.
+- **[Imperial (Solana) Trading Bot & Legatus](https://sypherscore.com/imperial-trading-bot)** — Single-account delta-neutral hedged pairs (S&P 500, Nasdaq 100, Gold) on `imperial.trade` at a flat 1 bps venue fee.
+- **Measured benchmarks:** QFEX S&P 500 **~$38 per $1M** ($350M+ total volume, $114M week 30 Nov–6 Dec 2026, + 30% fee cashback via `qfex.com/@Vesper` + [Weekly Reward Pool](https://sypherscore.com/vesper/reward-pool)); Vesper LR (`RISEx × Lighter RH`) **$97/M SPY** and **$139/M BTC** (6 Dec 2026 test wallet, excl. funding).
