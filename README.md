@@ -13,7 +13,8 @@
   <a href="https://sypherscore.com/qfex-cost-index">QFEX Cost Index</a> ·
   <a href="https://x.com/Vesper_mm">X</a> ·
   <a href="https://t.me/sypherscore">Telegram</a> ·
-  <a href="https://discord.gg/2q74j5faJv">Discord</a>
+  <a href="https://discord.gg/2q74j5faJv">Discord</a> ·
+  <a href="https://www.producthunt.com/products/vesper-by-sypherscore">Product Hunt</a>
 </p>
 
 ---
