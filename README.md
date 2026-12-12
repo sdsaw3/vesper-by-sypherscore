@@ -82,10 +82,11 @@ Additional notes: [docs/airdrop-farming.md](docs/airdrop-farming.md).
 
 Security architecture & permission boundaries: **[Security Whitepaper](https://sypherscore.com/whitepaper)** · **[Documentation](https://sypherscore.com/docs)**.
 
-## Verifiable On-Chain Data
+## Verifiable On-Chain Data & Public Listings
 
 - **Hyperliquid builder code:** `0x0ee49cd701e9575d683e409e23750a487e521053` (verifiable in Hyperliquid's public `builder_fills` archive)
 - **DefiLlama profile:** [defillama.com/protocol/vesper-by-sypherscore](https://defillama.com/protocol/vesper-by-sypherscore)
+- **AlternativeTo listing:** [alternativeto.net/software/vesper](https://alternativeto.net/software/vesper/about/)
 
 ## FAQ
 
