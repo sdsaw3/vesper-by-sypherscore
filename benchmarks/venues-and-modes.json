@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "asOf": "2026-12-09",
+  "asOf": "2026-12-12",
   "product": {
     "name": "Vesper by SypherScore",
     "organization": "SypherScore",
@@ -17,6 +17,9 @@
   },
   "flagshipComparisons": {
     "cheapestBots": "https://sypherscore.com/cheapest-perp-dex-trading-bot",
+    "vsAtoma": "https://sypherscore.com/atoma-alternative",
+    "vesperAxis": "https://sypherscore.com/vesper-axis-trading-bot",
+    "vesperAxisGuide": "https://sypherscore.com/vesper/guide/axis",
     "bestAirdropBots": "https://sypherscore.com/best-perp-dex-airdrop-farming-bots",
     "deltaNeutralByPair": "https://sypherscore.com/best-delta-neutral-points-farming-bot",
     "vsHummingbot": "https://sypherscore.com/hummingbot-alternative",
@@ -26,6 +29,21 @@
     "vsQfex2": "https://sypherscore.com/vesper-vs-qfex2"
   },
   "modes": [
+    {
+      "id": "vesper-axis",
+      "venue": "Entropy io: / trade[XYZ] (Hyperliquid HIP-3) + Lighter Robinhood Chain",
+      "type": "cross-venue delta-neutral spread arbitrage",
+      "minimumDepositUsd": 50,
+      "performanceFeePct": 0,
+      "withdrawalFeePct": 0,
+      "pointsCutPct": 0,
+      "builderFeeBps": 0.2,
+      "lighterStandardTakerPct": 0,
+      "targetCpm": "~$0 per $1M (engineering target; profit not guaranteed)",
+      "marketsCount": 6,
+      "features": ["50/50 split from $50 ($25 USDC + $25 USDG)", "All 6 Auto market selector", "Auto-verifies Lighter Standard 0% tier", "NakedLegGuard + isolated margin deleverage", "Sign & Stop Flat ($0 gas)", "100% exchange points kept + Vesper V-Points"],
+      "urls": ["https://sypherscore.com/vesper/guide/axis", "https://sypherscore.com/vesper-axis-trading-bot", "https://sypherscore.com/atoma-alternative"]
+    },
     {
       "id": "qfex-smart-taker",
       "venue": "QFEX",

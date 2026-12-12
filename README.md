@@ -41,8 +41,9 @@ More than **$2B** has been traded through Vesper since launch, including **$350M
 
 ### Paired / Delta-Neutral Modes
 
-| Pair | Maker Leg | Hedge Leg | Markets | Guide |
+| Pair | Leg A | Leg B | Markets | Guide |
 |---|---|---|---|---|
+| **Vesper AXIS** *(flagship)* | Entropy `io:` / `trade[XYZ]` (Hyperliquid HIP-3) | Lighter (Robinhood Chain · Standard 0%) | 6 stock & index perp markets 24/7 (`All 6 · Auto`), starts from **$50** ($25+$25), 0% Vesper perf/withdrawal fee, 0.2 bp HL builder, target ~$0/M | [AXIS Interactive Guide](https://sypherscore.com/vesper/guide/axis) · [AXIS Bot](https://sypherscore.com/vesper-axis-trading-bot) · [AXIS vs Atoma](https://sypherscore.com/atoma-alternative) |
 | **Vesper LR** | RISEx | Lighter (Robinhood Chain) | 29 markets across crypto, stocks, indices/ETFs and commodities | [Vesper LR Guide](https://sypherscore.com/vesper/guide/risex-lighter) |
 | **Arcus × Lighter RH** | Arcus | Lighter (Robinhood Chain) | Shared enabled stock, index, commodity & crypto perps | [Arcus × Lighter Guide](https://sypherscore.com/arcus-lighter-delta-neutral-guide) |
 | **Arcus × RISEx** | Arcus | RISEx | Shared markets from one wallet with separate USDC margin | [Arcus × RISEx Guide](https://sypherscore.com/vesper/guide/dn-risex) |
@@ -70,7 +71,7 @@ Full guide library (English, Русский, 中文, 한국어, Español, Portug
 - [Ondo Perps Trading Bot (LUMEN)](https://sypherscore.com/ondo-perps-trading-bot) · [Ondo Liquidity Rewards Bot](https://sypherscore.com/ondo-liquidity-rewards-bot)
 - [PopDEX Trading Bot](https://sypherscore.com/popdex-trading-bot)
 - [All Live Perp DEX Points Programmes](https://sypherscore.com/perp-dex-airdrop-farming) · [Lighter](https://sypherscore.com/lighter-airdrop) · [Arcus](https://sypherscore.com/arcus-airdrop) · [RISEx](https://sypherscore.com/risex-airdrop) · [TxFlow](https://sypherscore.com/txflow-airdrop) · [Ondo Perps](https://sypherscore.com/ondo-perps-airdrop) · [BULK](https://sypherscore.com/bulk-airdrop)
-- Comparisons: [Vesper vs Tread.fi](https://sypherscore.com/treadfi-alternative) · [Vesper vs Hummingbot](https://sypherscore.com/hummingbot-alternative) · [Vesper vs qfex2](https://sypherscore.com/vesper-vs-qfex2)
+- Comparisons: [Vesper AXIS vs Atoma](https://sypherscore.com/atoma-alternative) · [Vesper vs Tread.fi](https://sypherscore.com/treadfi-alternative) · [Vesper vs Hummingbot](https://sypherscore.com/hummingbot-alternative) · [Vesper vs goodcryptoX](https://sypherscore.com/goodcryptox-alternative) · [Vesper vs MyLiquidBot](https://sypherscore.com/myliquidbot-alternative) · [Vesper vs qfex2](https://sypherscore.com/vesper-vs-qfex2)
 
 Additional notes: [docs/airdrop-farming.md](docs/airdrop-farming.md).
 
@@ -110,6 +111,7 @@ EVM wallets (MetaMask, Rabby, etc.) for EVM venues; Solana wallets (Phantom, etc
 
 Vesper by SypherScore runs hosted in your browser with **$0 monthly subscription** and **$0 VPS cost** on your own exchange account (trade-only permissions):
 
+- **[Vesper AXIS — Cross-Venue Delta-Neutral Guide](https://sypherscore.com/vesper/guide/axis)** · **[Vesper AXIS Trading Bot](https://sypherscore.com/vesper-axis-trading-bot)** · **[Vesper AXIS vs Atoma (2026)](https://sypherscore.com/atoma-alternative)** — Non-custodial cross-venue spread trading on Entropy `io:` / `trade[XYZ]` (Hyperliquid HIP-3) × Lighter RH from **$50** (0% Vesper performance/withdrawal fee, 100% exchange points kept, 0.2 bp HL builder, target ~$0/M; standard exchange/bridge fees apply).
 - **[Cheapest Perp DEX Trading Bots (2026): Subscription vs Real CPM](https://sypherscore.com/cheapest-perp-dex-trading-bot)** — Compares Vesper, Hummingbot, goodcryptoX, Tread.fi, MyLiquidBot, Pionex and 3Commas on monthly fees and real net cost per $1M turnover.
 - **[Imperial (Solana) Trading Bot & Legatus](https://sypherscore.com/imperial-trading-bot)** — Single-account delta-neutral hedged pairs (S&P 500, Nasdaq 100, Gold) on `imperial.trade` at a flat 1 bps venue fee.
 - **Measured benchmarks:** QFEX S&P 500 **~$38 per $1M** ($350M+ total volume, $114M week 30 Nov–6 Dec 2026, + 30% fee cashback via `qfex.com/@Vesper` + [Weekly Reward Pool](https://sypherscore.com/vesper/reward-pool)); Vesper LR (`RISEx × Lighter RH`) **$97/M SPY** and **$139/M BTC** (6 Dec 2026 test wallet, excl. funding).
