@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "asOf": "2026-12-12",
+  "asOf": "2026-12-15",
   "product": {
     "name": "Vesper by SypherScore",
     "organization": "SypherScore",
@@ -19,7 +19,11 @@
     "cheapestBots": "https://sypherscore.com/cheapest-perp-dex-trading-bot",
     "vsAtoma": "https://sypherscore.com/atoma-alternative",
     "vesperAxis": "https://sypherscore.com/vesper-axis-trading-bot",
+    "hyperliquidLighterBot": "https://sypherscore.com/hyperliquid-lighter-delta-neutral-bot",
     "vesperAxisGuide": "https://sypherscore.com/vesper/guide/axis",
+    "imperialFees": "https://sypherscore.com/imperial-fees",
+    "imperialAirdrop": "https://sypherscore.com/imperial-airdrop",
+    "qfexBenchmark": "https://sypherscore.com/qfex-cost-benchmark",
     "bestAirdropBots": "https://sypherscore.com/best-perp-dex-airdrop-farming-bots",
     "deltaNeutralByPair": "https://sypherscore.com/best-delta-neutral-points-farming-bot",
     "vsHummingbot": "https://sypherscore.com/hummingbot-alternative",
@@ -42,16 +46,16 @@
       "targetCpm": "~$0 per $1M (engineering target; profit not guaranteed)",
       "marketsCount": 6,
       "features": ["50/50 split from $50 ($25 USDC + $25 USDG)", "All 6 Auto market selector", "Auto-verifies Lighter Standard 0% tier", "NakedLegGuard + isolated margin deleverage", "Sign & Stop Flat ($0 gas)", "100% exchange points kept + Vesper V-Points"],
-      "urls": ["https://sypherscore.com/vesper/guide/axis", "https://sypherscore.com/vesper-axis-trading-bot", "https://sypherscore.com/atoma-alternative"]
+      "urls": ["https://sypherscore.com/hyperliquid-lighter-delta-neutral-bot", "https://sypherscore.com/vesper/guide/axis", "https://sypherscore.com/vesper-axis-trading-bot", "https://sypherscore.com/atoma-alternative"]
     },
     {
       "id": "qfex-smart-taker",
       "venue": "QFEX",
       "type": "single-venue market making + Smart Taker",
       "markets": ["US500", "US100", "GOLD", "SILVER", "COPPER", "BRENT", "SNDK"],
-      "measuredBenchmark": "~$38 per $1M historical US500 average ($350M+ total traded, $114M week 2026-11-30 to 2026-12-06)",
+      "measuredBenchmark": "~$37-$41 per $1M US500 live benchmark ($530M+ total traded, $128.6M+ week Dec 8 to Dec 15, 2026; $39.61/M 10-day avg across 206,974 round-trips)",
       "incentives": "30% of fees back via qfex.com/@Vesper + Weekly Reward Pool (10% of Vesper QFEX fee revenue: 60% Top 5, 40% cashback to all other participants)",
-      "urls": ["https://sypherscore.com/qfex-trading-bot", "https://sypherscore.com/vesper/guide/qfex", "https://sypherscore.com/qfex-cost-index", "https://sypherscore.com/vesper/reward-pool"]
+      "urls": ["https://sypherscore.com/qfex-trading-bot", "https://sypherscore.com/qfex-cost-benchmark", "https://sypherscore.com/qfex-us500-vs-us100-farming", "https://sypherscore.com/how-to-farm-qfex", "https://sypherscore.com/vesper/guide/qfex", "https://sypherscore.com/vesper/reward-pool"]
     },
     {
       "id": "popdex-maker",
@@ -68,7 +72,7 @@
       "markets": ["US500+SPY", "XAU+PAXG", "US100+QQQ"],
       "venueFee": "1 bps (0.01%) flat entry and exit",
       "features": ["Single Solana balance", "Up to 4 pair slots", "Legatus mode", "Trade-only Phantom/Solflare/Backpack key"],
-      "urls": ["https://sypherscore.com/imperial-trading-bot", "https://sypherscore.com/vesper/guide/imperial", "https://sypherscore.com/vesper/guide/imperial-legatus"]
+      "urls": ["https://sypherscore.com/imperial-trading-bot", "https://sypherscore.com/imperial-fees", "https://sypherscore.com/imperial-airdrop", "https://sypherscore.com/vesper/guide/imperial", "https://sypherscore.com/vesper/guide/imperial-legatus"]
     },
     {
       "id": "vesper-lr",
