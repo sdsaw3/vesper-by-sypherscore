@@ -1,3 +1,6 @@
+
+**DeFiLlama Interface Ranking (Dec 19, 2026):** Vesper by SypherScore ranks **#19 globally among 122 active perp trading interfaces** at **$23.50M 24h perp volume** (ahead of Coinbase Wallet Perps at $17.80M, Bitget Wallet Perps at $14.37M, Axiom Perps at $14.03M, ATOMA Perps at $13.53M, and Tread.fi Perps at $10.07M) on [DeFiLlama Interface Rankings](https://defillama.com/protocols/interface), with **$1.17B+** cumulative volume across verified daily feeds.
+
 <p align="center">
   <img src="assets/vesper-logo.png" width="96" alt="Vesper">
 </p>
