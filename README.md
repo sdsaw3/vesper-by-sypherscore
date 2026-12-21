@@ -24,7 +24,7 @@
 
 **Vesper by SypherScore** runs automated market-making, Smart Taker, and paired delta-neutral strategies directly on your own perpetual exchange account. You connect a wallet, approve a trade-only session/API key (no withdrawal permissions), pick a venue and mode, and press Start.
 
-More than **$2B** has been traded through Vesper since launch, including **$530M+** on QFEX (**$128.6M+** in the 7-day week of Dec 8 to Dec 15, 2026).
+Ranked **#19 globally** among 122 perpetual trading interfaces on [DeFiLlama](https://defillama.com/protocol/vesper-by-sypherscore) (**$23.50M** peak 24h volume, **$1.17B+** tracked cumulative notional across **10 venues**, and over **$2B** traded since launch, including **$611M+** on QFEX and **$41.6M+** 30-day volume on Imperial Solana).
 
 ## Supported Venues & Modes
 
@@ -32,9 +32,9 @@ More than **$2B** has been traded through Vesper since launch, including **$530M
 
 | Venue | Mode | Markets | Key Details | Guide |
 |---|---|---|---|---|
-| **QFEX** | Smart Taker | US500, US100, GOLD, SILVER, COPPER, BRENT, SNDK | Smart / More / Max levels, `Cheap hours only` filter, Weekly Reward Pool (10% of Vesper QFEX fee revenue: 60% Top 5, 40% cashback to all other participants) | [QFEX Guide](https://sypherscore.com/vesper/guide/qfex) · [Reward Pool](https://sypherscore.com/vesper/reward-pool) |
-| **Imperial** (Solana) | Hedged Pairs & Legatus | S&P 500, Nasdaq 100, Gold | Opposing legs on two related contracts inside one Solana account (1 bps venue fee), up to 4 pair slots, Legatus daily held-volume boost (+0.25x at $250K up to +10x at $10M) | [Imperial Bot](https://sypherscore.com/imperial-trading-bot) · [Fees](https://sypherscore.com/imperial-fees) · [Airdrop & Legatus](https://sypherscore.com/imperial-airdrop) · [Guide](https://sypherscore.com/vesper/guide/imperial) |
-| **Ondo Perps** | LUMEN (Classic / Volume + Liquidity) | Equities, indices, commodities, crypto | Classic runs up to 3 volume markets; Volume + Liquidity runs 1 volume market + 1 to 2 resting liquidity markets | [LUMEN Guide](https://sypherscore.com/vesper/guide/lumen) · [Ondo Rewards](https://sypherscore.com/ondo-perps-rewards) |
+| **QFEX** | Smart Taker | US500, US100, GOLD, SILVER, COPPER, BRENT, SNDK | Smart / More / Max levels, `Cheap hours only` filter, rolling 30-day fee tier down to 0% maker, Weekly Reward Pool (10% of Vesper QFEX fee revenue: 60% Top 5, 40% cashback to all other participants) | [QFEX Trading Desk](https://sypherscore.com/vesper/qfex) · [QFEX Guide](https://sypherscore.com/vesper/guide/qfex) · [Reward Pool](https://sypherscore.com/vesper/reward-pool) |
+| **Imperial** (Solana) | Hedged Pairs & Legatus | S&P 500, Nasdaq 100, Gold | Opposing legs on two related contracts inside one Solana account (1 bps venue fee), up to 4 pair slots, Maelstrom ($25K/day) + Legatus daily held-volume boost (+0.25x at $250K up to +10x at $10M) | [Imperial Bot](https://sypherscore.com/imperial-trading-bot) · [Fees](https://sypherscore.com/imperial-fees) · [Airdrop & Legatus](https://sypherscore.com/imperial-airdrop) · [Guide](https://sypherscore.com/vesper/guide/imperial-legatus) |
+| **Ondo Perps** | LUMEN (Classic / Volume + Liquidity) | Equities, indices, commodities, crypto | Classic runs up to 3 volume markets; Volume + Liquidity runs 1 volume market + 1 to 2 resting liquidity markets | [LUMEN Bot](https://sypherscore.com/ondo-perps-trading-bot) · [LUMEN Guide](https://sypherscore.com/vesper/guide/lumen) · [Ondo Rewards](https://sypherscore.com/ondo-perps-rewards) |
 | **PopDEX** | Trading Cup Auto-Pilot (100% Taker) & Multi-Market Maker | BTC, ETH, US500, US100 | Official Trading Partner for POP Into 2027 Trading Cup (Dec 14, 2026 to Jan 11, 2027): 100% eligible Taker Auto-Pilot across 6 stackable Cup pools ($124K) + $100K+ Weekly MegaPop draw (code `SYPHER`: 20% off PopDEX fees + Vesper Reward Pool rebate). Also supports 4-market Classic Maker | [Trading Cup Guide](https://sypherscore.com/vesper/guide/popdex-cup) · [Cup Cabinet](https://sypherscore.com/vesper-popdex) · [Classic Guide](https://sypherscore.com/vesper/guide/popdex) |
 | **TxFlow** | TxFlow Maker | Up to 3 TxFlow markets per session | Two-sided maker quoting from one account, per-market Stop, funding tracked separately | [TxFlow Maker Guide](https://sypherscore.com/vesper/guide/txflow-mm) |
 | **Entropy** (Hyperliquid HIP-3) | ATMOS / Manual | ANTH, SNDK and supported HIP-3 markets | Trade-only authorization on your Hyperliquid account with CPM and fill tracking | [ATMOS Guide](https://sypherscore.com/vesper/guide/exite) · [Manual Guide](https://sypherscore.com/vesper/guide/entropy) |
@@ -56,6 +56,15 @@ More than **$2B** has been traded through Vesper since launch, including **$530M
 | **Perpl × Lighter** | Perpl | Lighter | BTC, SOL | [Perpl × Lighter Guide](https://sypherscore.com/vesper/guide/dn) |
 
 Full guide library (English, Русский, 中文, 한국어, Español, Português): **https://sypherscore.com/vesper/guides**
+
+## Video Walkthroughs & December 2026 Benchmarks
+
+- **YouTube: Imperial.trade Airdrop Farming Bot on Solana (2026) | 1 bp Fees, Maelstrom and Legatus (3:30):** https://youtu.be/YLbYIbTf1CY
+- **YouTube: Best Hyperliquid HIP-3 & Lighter Delta-Neutral Bots (2026) | Vesper AXIS vs Atoma vs Tread.fi (3:52):** https://youtu.be/cgXiD09Os7g
+- **YouTube: Best Ondo Perps Trading Bots (2026) | Vesper LUMEN vs GoodCryptoX vs Gainium vs Tread.fi (3:48):** https://youtu.be/zMd7s8eFwlQ
+- **Engineering Breakdown (Markdown + Python 3):** [Vesper AXIS (HIP-3 x Lighter) & Ondo Perps LUMEN Technical Comparison](./benchmarks/AXIS_LUMEN_ONDO_LIGHTER_2026.md)
+- **Standalone QFEX Trading Desk:** https://sypherscore.com/vesper/qfex ([Interactive Guide](https://sypherscore.com/vesper/guide/qfex), 1 or 2 markets from one deposit, rolling 30-day fee tier calculator down to 0% maker)
+- **Imperial Solana Guides:** [Imperial Airdrop, Maelstrom & Legatus](https://sypherscore.com/imperial-airdrop) · [Imperial 1 bps Fees](https://sypherscore.com/imperial-fees) · [Imperial Bot](https://sypherscore.com/imperial-trading-bot)
 
 ## Public Analytics, Cost Indexes & Tools (SypherScore)
 
