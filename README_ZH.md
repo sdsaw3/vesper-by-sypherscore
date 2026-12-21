@@ -1,0 +1,66 @@
+**DeFiLlama 交易接口全球排名 (2026年12月19日):** Vesper by SypherScore 在全球 122 个活跃永续合约交易接口中位列 **第 19 名**，24 小时峰值成交量达 **$2,350 万美元**（超过 Coinbase Wallet Perps 的 $1,780 万、Bitget Wallet Perps 的 $1,437 万、Axiom Perps 的 $1,403 万、ATOMA Perps 的 $1,353 万和 Tread.fi Perps 的 $1,007 万），可通过 [DeFiLlama Interface Rankings](https://defillama.com/protocols/interface) 实时验证，已验证累计成交量超过 **$11.7 亿美元**。
+
+<p align="center">
+  <img src="assets/vesper-logo.png" width="96" alt="Vesper">
+</p>
+
+<h1 align="center">Vesper by SypherScore (简体中文文档)</h1>
+
+<p align="center">
+  面向永续合约 DEX 的非托管自动做市与 Delta 中性对冲交易机器人。<br>
+  <em>与 Vesper Finance 无关。</em><br><br>
+  <a href="./README.md">English README</a> ·
+  <a href="https://sypherscore.com/zh/vesper">中文官网</a> ·
+  <a href="https://sypherscore.com/vesper/qfex?lang=zh">QFEX 交易台</a> ·
+  <a href="https://sypherscore.com/zh/imperial-trading-bot">Imperial 机器人</a> ·
+  <a href="https://sypherscore.com/zh/vesper-axis-trading-bot">Vesper AXIS 对冲</a> ·
+  <a href="https://x.com/Vesper_mm">X</a> ·
+  <a href="https://t.me/sypherscore">Telegram</a> ·
+  <a href="https://discord.gg/2q74j5faJv">Discord</a>
+</p>
+
+---
+
+**Vesper by SypherScore** 直接运行在你自己的永续合约交易所账户上，支持自动挂单做市、Smart Taker 刷量以及跨平台 Delta 中性对冲。你只需连接钱包，授权一把**仅限交易权限、无法提币**的会话或 API 密钥，选择交易所与策略模式，点击启动即可云端 24/7 运行，月费 **$0**，无需自购 VPS。
+
+在 [DeFiLlama](https://defillama.com/protocol/vesper-by-sypherscore) 全球 122 个永续合约交易接口中排名 **#19**，支持 **10 个主流永续 DEX 平台**，累计实盘跟踪成交量超 **$11.7 亿美元**（上线以来总成交量超 **$20 亿美元**，其中 QFEX 超 **$6.11 亿**，Solana 链上 Imperial 30 日成交量超 **$4,160 万**）。
+
+## 核心支持平台与策略模式
+
+### 单平台策略 (做市 / 积分刷量)
+
+| 平台 | 模式 | 主要交易对 | 核心参数与费用 | 中文/英文入口 |
+|---|---|---|---|---|
+| **QFEX** | Smart Taker / 自动刷量 | US500, US100, GOLD, SILVER, COPPER, BRENT, SNDK | 三档强度 (Smart / More / Max)，支持低磨损时段过滤，30 日滚动成交量等级可降至 **0% 挂单手续费**，每周 10% Vesper 返佣奖池（前 5 名占 60%，其余参与者共享 40% 返现） | [QFEX 独立交易台](https://sypherscore.com/vesper/qfex?lang=zh) · [QFEX 刷量教程](https://sypherscore.com/zh/how-to-farm-qfex) · [QFEX 机器人](https://sypherscore.com/zh/qfex-trading-bot) · [真实磨损基准](https://sypherscore.com/zh/qfex-cost-benchmark) |
+| **Imperial (Solana)** | 单账户对冲组合 & Legatus | S&P 500, Nasdaq 100, Gold | 同一 Solana 账户内开设高度相关合约的反向对冲仓位，平台固定 **1 bps (0.01%)** 手续费，最多 4 组并行，自动对接 Maelstrom ($25K/日) 与 Legatus 持仓加成（$250K 起 +0.25x，最高 +10x） | [Imperial 机器人](https://sypherscore.com/zh/imperial-trading-bot) · [Imperial 空投攻略](https://sypherscore.com/zh/imperial-airdrop) · [1 bps 手续费详解](https://sypherscore.com/zh/imperial-fees) |
+| **Ondo Perps** | LUMEN (经典 / 成交+流动性) | 美股、指数、大宗商品、加密资产 | 经典模式单会话最多同时跑 3 个交易对；成交+流动性模式兼顾交易量与盘口挂单奖励 | [Ondo LUMEN 教程](https://sypherscore.com/vesper/guide/lumen) · [Ondo 流动性机器人](https://sypherscore.com/zh/ondo-liquidity-rewards-bot) |
+| **PopDEX** | Trading Cup 自动模式 & 多币种做市 | BTC, ETH, US500, US100 | POP Into 2027 交易大赛官方合作伙伴（100% 计入有效吃单量，支持 $124K 叠加奖池与每周 $100K+ MegaPop 抽奖），邀请码 `SYPHER` 享 20% 手续费折扣 | [PopDEX 机器人](https://sypherscore.com/zh/popdex-trading-bot) · [大赛入口](https://sypherscore.com/vesper-popdex) |
+| **Entropy / Arcus / TxFlow / Perpl** | ATMOS / Cypher / Maker | Hyperliquid HIP-3、主流币与美股合约 | 仅交易权限密钥授权，独立 CPM 追踪与一键平仓停止 | [所有平台目录](https://sypherscore.com/vesper-venues) |
+
+### 跨平台 Delta 中性对冲模式
+
+| 组合 | A 端 | B 端 | 特点 | 入口 |
+|---|---|---|---|---|
+| **Vesper AXIS** *(旗舰)* | Entropy `io:` / `trade[XYZ]` (Hyperliquid HIP-3) | Lighter (Robinhood Chain · 标准账户 0% 手续费) | 18 个美股、指数与金属合约 24/7 跨所对冲，**$50 起步** ($25 USDC + $25 USDG)，0% 订阅费、0% 绩效分成、0% 提现费，保留 100% 交易所积分，仅 0.2 bp HL builder 费，目标净磨损接近 $0/M | [Vesper AXIS 详解](https://sypherscore.com/zh/vesper-axis-trading-bot) · [Hyperliquid x Lighter 对冲指南](https://sypherscore.com/zh/hyperliquid-lighter-delta-neutral-bot) · [AXIS vs Atoma](https://sypherscore.com/atoma-alternative) |
+| **Vesper LR** | RISEx | Lighter (Robinhood Chain) | 29 个跨平台交易对，覆盖加密、美股、指数与商品 | [Vesper LR 教程](https://sypherscore.com/vesper/guide/risex-lighter) |
+| **Arcus x Lighter / RISEx / TxFlow** | Arcus / TxFlow | Lighter / RISEx | 单钱包授权，独立保证金与双边平仓成本核算 | [全部教程库](https://sypherscore.com/vesper/guides) |
+
+## 视频演示与 2026 年 12 月实盘基准
+
+- **Imperial.trade Solana 空投刷量机器人详解 (1 bp 费率、Maelstrom 与 Legatus):** https://youtu.be/YLbYIbTf1CY
+- **Hyperliquid HIP-3 x Lighter Delta 中性机器人对比 (Vesper AXIS vs Atoma vs Tread.fi):** https://youtu.be/cgXiD09Os7g
+- **Ondo Perps 交易机器人对比 (Vesper LUMEN vs GoodCryptoX vs Gainium vs Tread.fi):** https://youtu.be/zMd7s8eFwlQ
+- **技术拆解与开源 Python 审计脚本:** [AXIS & LUMEN 技术报告](./benchmarks/AXIS_LUMEN_ONDO_LIGHTER_2026.md) · [QFEX $1.7 亿成交量实盘基准](./benchmarks/QFEX_BENCHMARK_DEC_2026.md) · [qfex_cpm_audit.py](./tools/qfex_cpm_audit.py) · [imperial_legatus_calc.py](./tools/imperial_legatus_calc.py)
+
+## 3 步开始运行 (非托管安全架构)
+
+1. **连接钱包并授权交易密钥:** 打开 [sypherscore.com/zh/vesper](https://sypherscore.com/zh/vesper) 或直接进入 [QFEX 交易台](https://sypherscore.com/vesper/qfex?lang=zh)，签署仅限下单与撤单的会话密钥，**绝不授予提币或转账权限**。
+2. **设置保证金与模式:** 选择交易对、保证金与档位，支持从 $50 小额实测开始。
+3. **云端运行与实时监控:** 后台实时统计成交量、手续费、资金费率与**百万成交成本 (CPM)**，随时可点击「停止会话」一键撤单并平仓归零。
+
+## 链上可验证数据与安全说明
+
+- **Hyperliquid Builder Code:** `0x0ee49cd701e9575d683e409e23750a487e521053`（可在 Hyperliquid 公开 `builder_fills` 归档中查验）
+- **DeFiLlama 实时监控:** [defillama.com/protocol/vesper-by-sypherscore](https://defillama.com/protocol/vesper-by-sypherscore)
+- **安全白皮书:** [sypherscore.com/whitepaper](https://sypherscore.com/whitepaper)
+- **风险提示:** 永续合约做市与 Delta 中性交易存在行情剧烈波动、资金费率变化与滑点风险，不保证收益，请先小资金测试并关注实时 CPM 数据。
