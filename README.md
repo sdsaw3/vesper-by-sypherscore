@@ -1,5 +1,5 @@
 
-**DeFiLlama Interface Ranking (Dec 19, 2026):** Vesper by SypherScore ranks **#19 globally among 122 active perp trading interfaces** at **$23.50M 24h perp volume** (ahead of Coinbase Wallet Perps at $17.80M, Bitget Wallet Perps at $14.37M, Axiom Perps at $14.03M, ATOMA Perps at $13.53M, and Tread.fi Perps at $10.07M) on [DeFiLlama Interface Rankings](https://defillama.com/protocols/interface), with **$1.17B+** cumulative volume across verified daily feeds.
+**DeFiLlama Interface Ranking (Dec 23, 2026):** Vesper by SypherScore ranks **#19 globally among 122 active perp trading interfaces** at **$23.50M peak 24h perp volume** (ahead of Coinbase Wallet Perps at $17.80M, Bitget Wallet Perps at $14.37M, Axiom Perps at $14.03M, ATOMA Perps at $13.53M, and Tread.fi Perps at $10.07M) on [DeFiLlama Interface Rankings](https://defillama.com/protocols/interface), with **$1.26B+** cumulative volume across verified daily feeds.
 
 <p align="center">
   <img src="assets/vesper-logo.png" width="96" alt="Vesper">
@@ -11,6 +11,7 @@
   Non-custodial automated market-making and delta-neutral trading bot for perpetual DEXs.<br>
   <em>Not related to Vesper Finance.</em><br><br>
   <a href="./README_ZH.md">简体中文</a> ·
+  <a href="./README_KO.md">한국어</a> ·
   <a href="https://sypherscore.com/vesper">Website</a> ·
   <a href="https://sypherscore.com/vesper/guides">Setup Guides</a> ·
   <a href="https://sypherscore.com/best-perp-dex-airdrop-farming-bots">Bot Comparison</a> ·
@@ -25,7 +26,7 @@
 
 **Vesper by SypherScore** runs automated market-making, Smart Taker, and paired delta-neutral strategies directly on your own perpetual exchange account. You connect a wallet, approve a trade-only session/API key (no withdrawal permissions), pick a venue and mode, and press Start.
 
-Ranked **#19 globally** among 122 perpetual trading interfaces on [DeFiLlama](https://defillama.com/protocol/vesper-by-sypherscore) (**$23.50M** peak 24h volume, **$1.17B+** tracked cumulative notional across **10 venues**, and over **$2B** traded since launch, including **$611M+** on QFEX and **$41.6M+** 30-day volume on Imperial Solana).
+Ranked **#19 globally** among 122 perpetual trading interfaces on [DeFiLlama](https://defillama.com/protocol/vesper-by-sypherscore) (**$23.50M** peak 24h volume, **$1.26B+** tracked cumulative notional across **10 venues**, and over **$2B** traded since launch, including **$611M+** on QFEX and **$41.6M+** 30-day volume on Imperial Solana).
 
 ## Supported Venues & Modes
 

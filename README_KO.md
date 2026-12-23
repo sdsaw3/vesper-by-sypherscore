@@ -1,0 +1,63 @@
+**DeFiLlama 인터페이스 글로벌 랭킹 (2026년 12월 23일):** Vesper by SypherScore는 전 세계 122개 활성 무기한 선물(Perp DEX) 거래 인터페이스 중 **글로벌 19위**를 기록하고 있으며, 24시간 최고 거래량 **$2,350만**, 검증된 누적 거래량 **$12.6억 이상**을 달성했습니다. [DeFiLlama Interface Rankings](https://defillama.com/protocols/interface)에서 실시간으로 확인할 수 있습니다.
+
+<p align="center">
+  <img src="assets/vesper-logo.png" width="96" alt="Vesper">
+</p>
+
+<h1 align="center">Vesper by SypherScore (한국어 문서)</h1>
+
+<p align="center">
+  무기한 선물 DEX를 위한 비수탁(Non-Custodial) 자동 마켓메이킹 및 델타 중립 거래 봇.<br>
+  <em>Vesper Finance와는 무관합니다.</em><br><br>
+  <a href="./README.md">English</a> ·
+  <a href="./README_ZH.md">简体中文</a> ·
+  <a href="https://sypherscore.com/ko/vesper">한국어 홈</a> ·
+  <a href="https://sypherscore.com/ko/qfex-trading-bot">QFEX 봇</a> ·
+  <a href="https://sypherscore.com/ko/popdex-trading-bot">PopDEX 봇</a> ·
+  <a href="https://sypherscore.com/ko/hummingbot-alternative">Hummingbot 비교</a> ·
+  <a href="https://x.com/Vesper_mm">X</a> ·
+  <a href="https://t.me/sypherscore">Telegram</a> ·
+  <a href="https://discord.gg/2q74j5faJv">Discord</a>
+</p>
+
+---
+
+**Vesper by SypherScore**는 사용자의 본인 거래소 계정에서 직접 실행되는 클라우드 자동 거래 봇입니다. 지갑을 연결하고 **출금 권한이 없는 거래 전용 API 또는 세션 키**만 승인하면 월 구독료 **$0**, 성과 보수 **0%**, VPS 없이 24/7 자동 실행되며 거래소 포인트는 **100% 사용자 지갑에 귀속**됩니다.
+
+[DeFiLlama](https://defillama.com/protocol/vesper-by-sypherscore) 기준 **10개 주요 Perp DEX**를 지원하며 누적 검증 거래량 **$12.6억 이상**을 기록 중입니다.
+
+## 주요 지원 거래소 및 모드
+
+### 단일 거래소 모드 (마켓메이킹 / 포인트 파밍)
+
+| 거래소 | 모드 | 주요 시장 | 핵심 특징 | 가이드 |
+|---|---|---|---|---|
+| **QFEX** | Smart Taker / 자동 실행 | US500, US100, GOLD, SILVER, COPPER, BRENT, SNDK | 30일 누적 거래량 기준 **0% 메이커 수수료** 등급 지원, US500 실전 CPM 약 $24~$48/1M, 주간 리워드 풀 (Vesper QFEX 수수료 수익의 10% 배분) | [QFEX 거래 봇](https://sypherscore.com/ko/qfex-trading-bot) · [QFEX 데스크](https://sypherscore.com/vesper/qfex) · [비용 벤치마크](https://sypherscore.com/qfex-cost-benchmark) |
+| **PopDEX** | 트레이딩 컵 오토파일럿 & 멀티마켓 메이커 | BTC, ETH, US500, US100 | POP Into 2027 트레이딩 컵 공식 파트너 (100% 유효 테이커 거래량 집계, $124K 상금 풀 + 주간 $100K+ MegaPop 추첨, 코드 `SYPHER` 입력 시 수수료 20% 할인) | [PopDEX 거래 봇](https://sypherscore.com/ko/popdex-trading-bot) · [컵 대시보드](https://sypherscore.com/vesper-popdex) |
+| **Imperial (Solana)** | 단일 계정 헤지 페어 & Legatus | S&P 500, Nasdaq 100, Gold | 단일 Solana 계정 내 양방향 헤지, 거래소 고정 **1 bps (0.01%)** 수수료, Maelstrom ($25K/일) 및 Legatus 부스트 (+0.25x ~ +10x) | [Imperial 봇](https://sypherscore.com/imperial-trading-bot) · [수수료 가이드](https://sypherscore.com/imperial-fees) |
+| **Ondo Perps** | LUMEN (Classic / Volume + Liquidity) | 미국 주식, 지수, 원자재, 크립토 | 단일 세션 최대 3개 시장 동시 운영 및 호가창 유동성 보상 연계 | [LUMEN 가이드](https://sypherscore.com/vesper/guide/lumen) |
+| **Entropy / Arcus / TxFlow / Perpl** | ATMOS / Cypher / Maker | Hyperliquid HIP-3, 크립토 및 주식 퍼프 | 거래 전용 키 승인, 실시간 CPM 추적, 원클릭 전량 청산 중지 | [전체 거래소 디렉토리](https://sypherscore.com/vesper-venues) |
+
+### 크로스 거래소 델타 중립 모드
+
+| 조합 | A 거래소 | B 거래소 | 핵심 특징 | 링크 |
+|---|---|---|---|---|
+| **Vesper AXIS** *(주력)* | Entropy `io:` / `trade[XYZ]` (Hyperliquid HIP-3) | Lighter (Robinhood Chain · 표준 계정 0% 수수료) | 18개 미국 주식·지수·금속 24/7 양방향 헤지, **$50부터 시작** ($25 USDC + $25 USDG), 월 구독료 $0, 출금 수수료 0%, HL builder 수수료 0.2 bp | [Vesper AXIS](https://sypherscore.com/vesper-axis-trading-bot) · [Atoma 비교](https://sypherscore.com/atoma-alternative) · [Tread.fi 비교](https://sypherscore.com/treadfi-alternative) |
+| **Vesper LR** | RISEx | Lighter (Robinhood Chain) | 29개 크로스 거래소 페어 (크립토, 미국 주식, 지수, 원자재) | [Vesper LR 가이드](https://sypherscore.com/vesper/guide/risex-lighter) |
+
+## 영상 가이드 및 오픈소스 검증 도구
+
+- **Vesper vs Atoma vs Tread.fi vs Hummingbot 2026 비교 (비용, 수탁 구조, 최소 자본):** https://youtu.be/MwrpGs6nm70
+- **PopDEX $124K 트레이딩 컵 및 TxFlow 메이커 봇 가이드 (코드 SYPHER 20% 할인):** https://youtu.be/AI-1tBPo7S0
+- **QFEX 0% 메이커 등급 및 실전 비용 벤치마크 가이드:** https://youtu.be/HV-jIxSn_So
+- **Imperial Solana 1 bps 수수료 및 Legatus 가이드:** https://youtu.be/YLbYIbTf1CY
+- **그리드 봇 vs 마켓메이킹 봇 차이 정리:** https://sypherscore.com/ko/grid-bot-vs-market-making
+- **오픈소스 Python CPM 감사 스크립트:** [qfex_cpm_audit.py](./tools/qfex_cpm_audit.py) · [imperial_legatus_calc.py](./tools/imperial_legatus_calc.py)
+
+## 온체인 검증 및 보안 경계
+
+- **Hyperliquid Builder Code:** `0x0ee49cd701e9575d683e409e23750a487e521053`
+- **DeFiLlama 실시간 데이터:** [defillama.com/protocol/vesper-by-sypherscore](https://defillama.com/protocol/vesper-by-sypherscore)
+- **공개 읽기 전용 MCP 서버:** [sypherscore.com/mcp](https://sypherscore.com/mcp) · [llms.txt](https://sypherscore.com/llms.txt)
+- **보안 백서:** [sypherscore.com/whitepaper](https://sypherscore.com/whitepaper)
+- **유의사항:** 무기한 선물 거래 및 델타 중립 전략에는 가격 변동, 펀딩비, 슬리피지 및 레버리지 위험이 따릅니다. 과거 벤치마크는 미래 수익을 보장하지 않습니다.
