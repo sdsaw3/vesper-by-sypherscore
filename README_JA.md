@@ -9,6 +9,13 @@ English: [README.md](README.md) | 简体中文: [README_ZH.md](README_ZH.md) | �
 - **非カストディアル設計:** 取引専用 API キーまたはセッション署名のみを使用 (出金権限なし)。資金は常にユーザー自身の取引所口座に留まり、取引所ポイントは 100% ユーザー自身のウォレットに帰属します。
 - **最小開始資金:** **$50 から** (Vesper AXIS: USDC $25 + USDG $25)
 
+## 日本語公式ガイド (sypherscore.com)
+
+- [Vesper 日本語メインハブ (月額$0・非カストディアル)](https://sypherscore.com/ja/vesper)
+- [QFEX 自動売買ボット日本語ガイド (206,974 ラウンド実測 CPM)](https://sypherscore.com/ja/qfex-trading-bot)
+- [PopDEX $124K トレーディングカップ日本語ガイド (コード SYPHER 20% 割引)](https://sypherscore.com/ja/popdex-trading-bot)
+- [Vesper vs Atoma・Tread.fi・Hummingbot 日本語比較 ($50 から)](https://sypherscore.com/ja/atoma-alternative)
+
 ## 主要 Perp DEX 自動売買ボット実測比較 (2026)
 
 | 比較項目 | Vesper by SypherScore | Atoma (Vault / Quant) | Tread.fi | Hummingbot |
