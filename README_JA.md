@@ -1,0 +1,58 @@
+# Vesper by SypherScore (日本語ドキュメント)
+
+English: [README.md](README.md) | 简体中文: [README_ZH.md](README_ZH.md) | 한국어: [README_KO.md](README_KO.md)
+
+**Vesper by SypherScore** は、Perp DEX (分散型無期限先物取引所) 向けの非カストディアル自動売買・マーケットメイキング・クロス取引所デルタニュートラル実行プラットフォームです。
+
+- **DeFiLlama グローバルランキング:** 無期限取引インターフェース 122 社中 **世界 19 位**、検証済み累計出来高 **$1.26B+ (12.6億ドル超)** ([DeFiLlama リアルタイムデータ](https://defillama.com/protocol/vesper-by-sypherscore))
+- **料金体系:** 月額サブスクリプション **$0 / 月**、成果報酬 **0%** (取引所本来の手数料のみ)
+- **非カストディアル設計:** 取引専用 API キーまたはセッション署名のみを使用 (出金権限なし)。資金は常にユーザー自身の取引所口座に留まり、取引所ポイントは 100% ユーザー自身のウォレットに帰属します。
+- **最小開始資金:** **$50 から** (Vesper AXIS: USDC $25 + USDG $25)
+
+## 主要 Perp DEX 自動売買ボット実測比較 (2026)
+
+| 比較項目 | Vesper by SypherScore | Atoma (Vault / Quant) | Tread.fi | Hummingbot |
+|---|---|---|---|---|
+| 資金保管方式 | 非カストディアル (取引専用キー、出金不可) | 共有 Vault への預け入れ | 口座接続またはカストディアル | セルフホスト (VPS・運用保守が必要) |
+| 最小開始資金 | $50 から (Vesper AXIS) | 一般的に $4,000 水準 | 取引所条件に準拠 | 取引所条件に準拠 |
+| 固定月額費用 | $0 / 月 | 高額条件またはレベニューシェア | 固定月額料金 | ソフト無料 (VPS・開発運用コスト発生) |
+| ポイント帰属 | 100% ユーザー自身のウォレット | プロトコル/Vault 規定 | ユーザー口座 | ユーザー口座 |
+| 対応取引所 | 10 の Perp DEX (Hyperliquid HIP-3, Lighter, QFEX, Imperial Solana, Ondo Perps, PopDEX, Arcus, RISEx, TxFlow) | 特定 Vault 戦略 | マルチ取引所端末 | 汎用オープンソース基盤 |
+
+詳細比較ページ:
+- [Vesper vs Atoma](https://sypherscore.com/atoma-alternative)
+- [Vesper vs Tread.fi](https://sypherscore.com/treadfi-alternative)
+- [Vesper vs Hummingbot](https://sypherscore.com/hummingbot-alternative)
+- [2026 Perp DEX ボット実測コスト比較動画 (YouTube, 2分29秒)](https://youtu.be/MwrpGs6nm70)
+
+## 本番稼働中の主要 4 モード
+
+1. **Vesper AXIS (Hyperliquid HIP-3 x Lighter RH クロス取引所デルタニュートラル)**
+   米国株・指数・貴金属の無期限先物 18 ペアを 24/7 自動両建てヘッジ。Lighter 標準口座は手数料 0%、Hyperliquid は 0.2 bp ビルダー手数料のみで $50 から稼働可能。
+   詳細ガイド: https://sypherscore.com/vesper-axis-trading-bot
+
+2. **QFEX 24/7 米国株・コモディティ無期限先物 (Smart Taker / 0% メイカーティア)**
+   30 日累計出来高でメイカー手数料 0% に到達可能。US500 の実測 CPM は約 $24〜$48 / $1M 水準、毎週 10% の Vesper リベートプールにも対応。新規 Tier 5 アカウントは SNDK (メイカー 0% / テイカー 5 倍加点) を使うと Tier 4 到達コストを大幅に抑えられます。
+   QFEX デスク: https://sypherscore.com/vesper/qfex?lang=ja
+   QFEX ガイド: https://sypherscore.com/qfex-trading-bot
+   動画ガイド: https://youtu.be/HV-jIxSn_So
+
+3. **PopDEX $124K トレーディングカップ (公式パートナー自動売買)**
+   大会期間中はテイカー出来高 100% カウント。紹介コード `SYPHER` で手数料 20% 割引、6 つの賞金プールおよび毎週の MegaPop 抽選に同時参加可能。
+   PopDEX ガイド: https://sypherscore.com/popdex-trading-bot
+   動画ガイド: https://youtu.be/AI-1tBPo7S0
+
+4. **Imperial Solana 単一口座ヘッジ (固定 1 bps 手数料)**
+   同一の Solana 口座内で相関ペアを自動ヘッジし、Maelstrom ($25K/日) や Legatus ブースト条件を低コストで達成。
+   Imperial ガイド: https://sypherscore.com/imperial-trading-bot
+
+## オープンソース検証ツール & 読み取り専用 MCP
+
+- 公式サイト: https://sypherscore.com/vesper
+- 29 取引所リアルタイム資金調達率 & 読み取り専用 MCP サーバー (API キー不要): https://sypherscore.com/mcp
+- MCP リポジトリ (`com.sypherscore/vesper`): https://github.com/sdsaw3/vesper-sypherscore-mcp
+- QFEX CPM 監査ツール (Python, 依存関係ゼロ): https://github.com/sdsaw3/qfex-cpm-auditor
+- Perp DEX CPM / TCO 計算ツール: https://github.com/sdsaw3/perp-dex-cpm-calculator
+- クロス取引所デルタニュートラル監査ツール: https://github.com/sdsaw3/delta-neutral-perp-auditor
+
+免責事項: 無期限先物取引には価格変動、スプレッド、資金調達率およびレバレッジによる損失リスクがあります。過去の実測ベンチマークは将来の収益を保証するものではありません。
