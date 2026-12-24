@@ -11,10 +11,12 @@
   <em>Vesper Finance와는 무관합니다.</em><br><br>
   <a href="./README.md">English</a> ·
   <a href="./README_ZH.md">简体中文</a> ·
-  <a href="https://sypherscore.com/ko/vesper">한국어 홈</a> ·
+  <a href="./README_JA.md">日本語</a> ·
+  <a href="https://sypherscore.com/ko/perp-dex-points-value">무료 CPM 계산기</a> ·
   <a href="https://sypherscore.com/ko/qfex-trading-bot">QFEX 봇</a> ·
   <a href="https://sypherscore.com/ko/popdex-trading-bot">PopDEX 봇</a> ·
-  <a href="https://sypherscore.com/ko/hummingbot-alternative">Hummingbot 비교</a> ·
+  <a href="https://sypherscore.com/ko/txflow-airdrop">TxFlow 가이드</a> ·
+  <a href="https://sypherscore.com/mcp">MCP (Glama A)</a> ·
   <a href="https://x.com/Vesper_mm">X</a> ·
   <a href="https://t.me/sypherscore">Telegram</a> ·
   <a href="https://discord.gg/2q74j5faJv">Discord</a>
@@ -47,17 +49,18 @@
 
 ## 영상 가이드 및 오픈소스 검증 도구
 
+- **무료 4개국어 CPM 및 포인트 손익분기 계산기 (지갑 연결 불필요):** https://sypherscore.com/ko/perp-dex-points-value
+- **한국어 YouTube Short (월 $149 구독료 대신 $0, QFEX $24/1M, AXIS $50 시작):** https://youtube.com/shorts/6WbPvBgiWXY
 - **Vesper vs Atoma vs Tread.fi vs Hummingbot 2026 비교 (비용, 수탁 구조, 최소 자본):** https://youtu.be/MwrpGs6nm70
 - **PopDEX $124K 트레이딩 컵 및 TxFlow 메이커 봇 가이드 (코드 SYPHER 20% 할인):** https://youtu.be/AI-1tBPo7S0
 - **QFEX 0% 메이커 등급 및 실전 비용 벤치마크 가이드:** https://youtu.be/HV-jIxSn_So
 - **Imperial Solana 1 bps 수수료 및 Legatus 가이드:** https://youtu.be/YLbYIbTf1CY
-- **그리드 봇 vs 마켓메이킹 봇 차이 정리:** https://sypherscore.com/ko/grid-bot-vs-market-making
 - **오픈소스 Python CPM 감사 스크립트:** [qfex_cpm_audit.py](./tools/qfex_cpm_audit.py) · [imperial_legatus_calc.py](./tools/imperial_legatus_calc.py)
 
 ## 온체인 검증 및 보안 경계
 
 - **Hyperliquid Builder Code:** `0x0ee49cd701e9575d683e409e23750a487e521053`
 - **DeFiLlama 실시간 데이터:** [defillama.com/protocol/vesper-by-sypherscore](https://defillama.com/protocol/vesper-by-sypherscore)
-- **공개 읽기 전용 MCP 서버:** [sypherscore.com/mcp](https://sypherscore.com/mcp) · [llms.txt](https://sypherscore.com/llms.txt)
+- **공개 읽기 전용 MCP 서버 (Glama 공식 인증 A등급):** [sypherscore.com/mcp](https://sypherscore.com/mcp) · `https://sypherscore.com/api/mcp` · [Glama A등급 페이지](https://glama.ai/mcp/connectors/com.sypherscore/vesper-by-sypher-score) · [llms.txt](https://sypherscore.com/llms.txt)
 - **보안 백서:** [sypherscore.com/whitepaper](https://sypherscore.com/whitepaper)
 - **유의사항:** 무기한 선물 거래 및 델타 중립 전략에는 가격 변동, 펀딩비, 슬리피지 및 레버리지 위험이 따릅니다. 과거 벤치마크는 미래 수익을 보장하지 않습니다.
