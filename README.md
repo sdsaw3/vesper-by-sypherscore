@@ -1,5 +1,5 @@
 
-**DeFiLlama Interface Ranking (Dec 23, 2026):** Vesper by SypherScore ranks **#19 globally among 122 active perp trading interfaces** at **$23.50M peak 24h perp volume** (ahead of Coinbase Wallet Perps at $17.80M, Bitget Wallet Perps at $14.37M, Axiom Perps at $14.03M, ATOMA Perps at $13.53M, and Tread.fi Perps at $10.07M) on [DeFiLlama Interface Rankings](https://defillama.com/protocols/interface), with **$1.26B+** cumulative volume across verified daily feeds.
+**DeFiLlama Interface Ranking (Dec 23, 2026):** Vesper by SypherScore ranks **#16 globally among active perp trading interfaces** at **$23.50M peak 24h perp volume** (ahead of Coinbase Wallet Perps at $17.80M, Bitget Wallet Perps at $14.37M, Axiom Perps at $14.03M, ATOMA Perps at $13.53M, and Tread.fi Perps at $10.07M) on [DeFiLlama Interface Rankings](https://defillama.com/protocols/interface), with **$1.26B+** cumulative volume across verified daily feeds.
 
 <p align="center">
   <img src="assets/vesper-logo.png" width="96" alt="Vesper">
@@ -26,7 +26,7 @@
 
 **Vesper by SypherScore** runs automated market-making, Smart Taker, and paired delta-neutral strategies directly on your own perpetual exchange account. You connect a wallet, approve a trade-only session/API key (no withdrawal permissions), pick a venue and mode, and press Start.
 
-Ranked **#19 globally** among 122 perpetual trading interfaces on [DeFiLlama](https://defillama.com/protocol/vesper-by-sypherscore) (**$23.50M** peak 24h volume, **$1.26B+** tracked cumulative notional across **10 venues**, and over **$2B** traded since launch, including **$611M+** on QFEX and **$41.6M+** 30-day volume on Imperial Solana).
+Ranked **#16 globally** among perpetual trading interfaces on [DeFiLlama](https://defillama.com/protocol/vesper-by-sypherscore) (**$23.50M** peak 24h volume, **$1.26B+** tracked cumulative notional across **10 venues**, and over **$2B** traded since launch, including **$611M+** on QFEX and **$41.6M+** 30-day volume on Imperial Solana).
 
 ## Supported Venues & Modes
 
@@ -95,7 +95,9 @@ Additional notes: [docs/airdrop-farming.md](docs/airdrop-farming.md).
 2. **Choose market and mode.** Review margin, leverage, and mode settings in the dashboard and the venue guide.
 3. **Start and monitor.** Vesper tracks executed volume, fees, funding, and cost per $1M (CPM). Press Stop at any time from the cabinet to close positions and cancel session orders.
 
-Security architecture & permission boundaries: **[Security Whitepaper](https://sypherscore.com/whitepaper)** · **[Documentation](https://sypherscore.com/docs)**.
+Security architecture & permission boundaries: **[Security Whitepaper v2.0](https://sypherscore.com/whitepaper)** ([PDF](https://sypherscore.com/static/SypherScore_Security_Whitepaper_v2.0.pdf)) · **[Documentation v2.0](https://sypherscore.com/docs)** · **[security.txt](https://sypherscore.com/.well-known/security.txt)**.
+
+Official contacts: `security@sypherscore.com` (security & wallet-provider reviews), `team@sypherscore.com` (team & partnerships), [Telegram](https://t.me/sypherscore), [X @Vesper_mm](https://x.com/Vesper_mm).
 
 ## Verifiable On-Chain Data & Public Listings
 
