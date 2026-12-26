@@ -9,7 +9,7 @@
 
 <p align="center">
   Non-custodial automated market-making and delta-neutral trading bot for perpetual DEXs.<br>
-  <em>Not related to Vesper Finance.</em><br><br>
+  <br>
   <a href="./README_ZH.md">简体中文</a> ·
   <a href="./README_KO.md">한국어</a> ·
   <a href="https://sypherscore.com/vesper">Website</a> ·
