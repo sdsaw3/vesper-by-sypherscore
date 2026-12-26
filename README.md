@@ -157,3 +157,6 @@ Vesper by SypherScore runs hosted in your browser with **$0 monthly subscription
 - Official MCP Registry server `com.sypherscore/vesper` ([MCP overview](https://sypherscore.com/mcp) · [GitHub MCP repo](https://github.com/sdsaw3/vesper-sypherscore-mcp) · [llms.txt](https://sypherscore.com/llms.txt))
 - [Hyperliquid HIP-3 x Lighter RH Delta-Neutral Bots: Profit Floor, HLActionBudget & Naked-Leg Traps (Dev.to)](https://dev.to/vesper_mm/hyperliquid-hip-3-x-lighter-rh-delta-neutral-bots-2026-profit-floor-hlactionbudget-and-28nf)
 - [How Non-Custodial Perpetual DEX Bots Actually Reach Near $0/M Cost (Medium)](https://medium.com/@vesper_mm/how-non-custodial-perpetual-dex-bots-actually-reach-near-0-m-cost-hyperliquid-hip-3-lighter-rh-91188bc1e984)
+
+## Guides & Research
+- [Automated Delta-Neutral on Imperial Perps (Solana): Legatus Math, 3 Reward Pools, and Imperial V2](guides/imperial-v2-delta-neutral-solana.md) (Dec 26, 2026)
