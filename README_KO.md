@@ -1,4 +1,4 @@
-**DeFiLlama 인터페이스 글로벌 랭킹 (2026년 12월 23일):** Vesper by SypherScore는 전 세계 122개 활성 무기한 선물(Perp DEX) 거래 인터페이스 중 **글로벌 19위**를 기록하고 있으며, 24시간 최고 거래량 **$2,350만**, 검증된 누적 거래량 **$12.6억 이상**을 달성했습니다. [DeFiLlama Interface Rankings](https://defillama.com/protocols/interface)에서 실시간으로 확인할 수 있습니다.
+**DeFiLlama 인터페이스 글로벌 랭킹 (2026년 12월 28일):** Vesper by SypherScore는 전 세계 활성 무기한 선물(Perp DEX) 거래 인터페이스 상위 20위권에 올라 있으며, 24시간 최고 거래량 **$2,350만**, 검증된 누적 거래량 **$13.8억 이상**을 달성했습니다. [DeFiLlama Interface Rankings](https://defillama.com/protocols/interface)에서 실시간으로 확인할 수 있습니다.
 
 <p align="center">
   <img src="assets/vesper-logo.png" width="96" alt="Vesper">
@@ -26,7 +26,7 @@
 
 **Vesper by SypherScore**는 사용자의 본인 거래소 계정에서 직접 실행되는 클라우드 자동 거래 봇입니다. 지갑을 연결하고 **출금 권한이 없는 거래 전용 API 또는 세션 키**만 승인하면 월 구독료 **$0**, 성과 보수 **0%**, VPS 없이 24/7 자동 실행되며 거래소 포인트는 **100% 사용자 지갑에 귀속**됩니다.
 
-[DeFiLlama](https://defillama.com/protocol/vesper-by-sypherscore) 기준 **10개 주요 Perp DEX**를 지원하며 누적 검증 거래량 **$12.6억 이상**을 기록 중입니다.
+[DeFiLlama](https://defillama.com/protocol/vesper-by-sypherscore) 기준 **10개 주요 Perp DEX**를 지원하며 누적 검증 거래량 **$13.8억 이상**(QFEX $7.19억, Imperial Solana $9,550만 중 최근 7일 $4,810만, PopDEX $7,390만 중 최근 7일 $2,010만)을 기록 중입니다.
 
 ## 주요 지원 거래소 및 모드
 
@@ -34,9 +34,9 @@
 
 | 거래소 | 모드 | 주요 시장 | 핵심 특징 | 가이드 |
 |---|---|---|---|---|
-| **QFEX** | Smart Taker / 자동 실행 | US500, US100, GOLD, SILVER, COPPER, BRENT, SNDK | 30일 누적 거래량 기준 **0% 메이커 수수료** 등급 지원, US500 실전 CPM 약 $24~$48/1M, 주간 리워드 풀 (Vesper QFEX 수수료 수익의 10% 배분) | [QFEX 거래 봇](https://sypherscore.com/ko/qfex-trading-bot) · [QFEX 데스크](https://sypherscore.com/vesper/qfex) · [비용 벤치마크](https://sypherscore.com/qfex-cost-benchmark) |
-| **PopDEX** | 트레이딩 컵 오토파일럿 & 멀티마켓 메이커 | BTC, ETH, US500, US100 | POP Into 2027 트레이딩 컵 공식 파트너 (100% 유효 테이커 거래량 집계, $124K 상금 풀 + 주간 $100K+ MegaPop 추첨, 코드 `SYPHER` 입력 시 수수료 20% 할인) | [PopDEX 거래 봇](https://sypherscore.com/ko/popdex-trading-bot) · [컵 대시보드](https://sypherscore.com/vesper-popdex) |
-| **Imperial (Solana)** | 단일 계정 헤지 페어 & Legatus | S&P 500, Nasdaq 100, Gold | 단일 Solana 계정 내 양방향 헤지, 거래소 고정 **1 bps (0.01%)** 수수료, Maelstrom ($25K/일) 및 Legatus 부스트 (+0.25x ~ +10x) | [Imperial 봇](https://sypherscore.com/imperial-trading-bot) · [수수료 가이드](https://sypherscore.com/imperial-fees) |
+| **QFEX** | Smart Taker / 0% 메이커 | US500, US100, GOLD, SILVER, COPPER, BRENT, SNDK | 원클릭 0가스 지갑 연동, 30일 누적 기준 **0% 메이커 수수료**, 최근 7일 US500 실전 CPM 약 $20/1M(0% 등급 기준 ~$6/1M 수준), 주간 리워드 풀(Vesper QFEX 수수료 수익의 10% 배분) | [QFEX 한국어 데스크](https://sypherscore.com/vesper/qfex?lang=ko) · [QFEX 거래 봇](https://sypherscore.com/ko/qfex-trading-bot) · [비용 벤치마크](https://sypherscore.com/qfex-cost-benchmark) |
+| **PopDEX** | 트레이딩 컵 오토파일럿 & 멀티마켓 메이커 | BTC, ETH, US500, US100 | POP Into 2027 공식 파트너, **$15 USDT부터 시작 · 0가스**, 최근 7일 $2,010만 거래량, **$320K MegaPop** + 컵 상금 풀 100% 집계(개인 API 스크립트 제외), 코드 `SYPHER` 수수료 20% 할인 | [PopDEX 컵 가이드](https://sypherscore.com/vesper/guide/popdex-cup) · [PopDEX 한국어 데스크](https://sypherscore.com/pilot/vesper/popdex/app?lang=ko) · [PopDEX 봇](https://sypherscore.com/ko/popdex-trading-bot) |
+| **Imperial V2 (Solana)** | 단일 계정 헤지 페어 & Legatus | US500+SPY, US100+QQQ, XAU+PAXG | **$25 마진(20배, 약 $34.25 USDC)**부터 시작, 최근 7일 **$4,810만**(12월 27일 단일 일 $965만 신기록), 고정 **1 bps (0.01%)** 수수료, 3개 리워드 풀 동시 참여(메인 + Legatus + Maelstrom $25K/일) | [Imperial V2 한국어 데스크](https://sypherscore.com/vesper/imperial?lang=ko) · [시즌 1 계산기](https://sypherscore.com/ko/imperial-season-1-airdrop-calculator) · [Imperial 봇](https://sypherscore.com/imperial-trading-bot) |
 | **Ondo Perps** | LUMEN (Classic / Volume + Liquidity) | 미국 주식, 지수, 원자재, 크립토 | 단일 세션 최대 3개 시장 동시 운영 및 호가창 유동성 보상 연계 | [LUMEN 가이드](https://sypherscore.com/vesper/guide/lumen) |
 | **Entropy / Arcus / TxFlow / Perpl** | ATMOS / Cypher / Maker | Hyperliquid HIP-3, 크립토 및 주식 퍼프 | 거래 전용 키 승인, 실시간 CPM 추적, 원클릭 전량 청산 중지 | [전체 거래소 디렉토리](https://sypherscore.com/vesper-venues) |
 
@@ -50,6 +50,7 @@
 ## 영상 가이드 및 오픈소스 검증 도구
 
 - **무료 4개국어 CPM 및 포인트 손익분기 계산기 (지갑 연결 불필요):** https://sypherscore.com/ko/perp-dex-points-value
+- **한국어 YouTube 실측 비교 (24시간 미국 주식 무기한 선물 그리드 & 자동매매 4곳 비교 2026: QFEX vs Imperial V2 vs Ondo vs AXIS):** https://youtu.be/iQ0zGB3RUdg
 - **한국어 YouTube Short (월 $149 구독료 대신 $0, QFEX $24/1M, AXIS $50 시작):** https://youtube.com/shorts/6WbPvBgiWXY
 - **Vesper vs Atoma vs Tread.fi vs Hummingbot 2026 비교 (비용, 수탁 구조, 최소 자본):** https://youtu.be/MwrpGs6nm70
 - **PopDEX $124K 트레이딩 컵 및 TxFlow 메이커 봇 가이드 (코드 SYPHER 20% 할인):** https://youtu.be/AI-1tBPo7S0

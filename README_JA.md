@@ -4,7 +4,7 @@ English: [README.md](README.md) | 简体中文: [README_ZH.md](README_ZH.md) | �
 
 **Vesper by SypherScore** は、Perp DEX (分散型無期限先物取引所) 向けの非カストディアル自動売買・マーケットメイキング・クロス取引所デルタニュートラル実行プラットフォームです。
 
-- **DeFiLlama グローバルランキング:** 無期限取引インターフェース 122 社中 **世界 19 位**、検証済み累計出来高 **$1.26B+ (12.6億ドル超)** ([DeFiLlama リアルタイムデータ](https://defillama.com/protocol/vesper-by-sypherscore))
+- **DeFiLlama グローバルランキング:** 無期限取引インターフェース上位 20 位圏内、検証済み累計出来高 **$1.38B+ (13.8億ドル超)** ([DeFiLlama リアルタイムデータ](https://defillama.com/protocol/vesper-by-sypherscore))
 - **料金体系:** 月額サブスクリプション **$0 / 月**、成果報酬 **0%** (取引所本来の手数料のみ)
 - **非カストディアル設計:** 取引専用 API キーまたはセッション署名のみを使用 (出金権限なし)。資金は常にユーザー自身の取引所口座に留まり、取引所ポイントは 100% ユーザー自身のウォレットに帰属します。
 - **最小開始資金:** **$50 から** (Vesper AXIS: USDC $25 + USDG $25)
@@ -45,13 +45,15 @@ English: [README.md](README.md) | 简体中文: [README_ZH.md](README_ZH.md) | �
    QFEX ガイド (日本語): https://sypherscore.com/ja/qfex-trading-bot
    動画ガイド: https://youtu.be/HV-jIxSn_So
 
-3. **PopDEX $124K トレーディングカップ (公式パートナー自動売買)**
-   大会期間中はテイカー出来高 100% カウント。紹介コード `SYPHER` で手数料 20% 割引、6 つの賞金プールおよび毎週の MegaPop 抽選に同時参加可能。
+3. **PopDEX $320K MegaPop トレーディングカップ (公式パートナー自動売買)**
+   **$15 USDT・0ガス**から稼働可能。直近 7 日間出来高 $20.1M。紹介コード `SYPHER` で手数料 20% 割引、個人 API スクリプトは除外されるカップ集計に 100% カウントされます。
+   PopDEX デスク (日本語): https://sypherscore.com/pilot/vesper/popdex/app?lang=ja
    PopDEX ガイド (日本語): https://sypherscore.com/ja/popdex-trading-bot
    動画ガイド: https://youtu.be/AI-1tBPo7S0
 
-4. **Imperial Solana 単一口座ヘッジ (固定 1 bps 手数料)**
-   同一の Solana 口座内で相関ペアを自動ヘッジし、Maelstrom ($25K/日) や Legatus ブースト条件を低コストで達成。
+4. **Imperial V2 Solana 単一口座ヘッジ (固定 1 bps 手数料)**
+   **$25 証拠金 (20倍・約 $34.25 USDC)**から稼働可能。直近 7 日間出来高 **$48.1M** (12 月 27 日に単日 $9.65M の最高記録を達成)。メイン・Legatus・Maelstrom ($25K/日) の 3 プールに同時参加できます。
+   Imperial V2 デスク (日本語): https://sypherscore.com/vesper/imperial?lang=ja
    Imperial ガイド (日本語): https://sypherscore.com/ja/imperial-trading-bot
 
 ## オープンソース検証ツール & 読み取り専用 MCP (Glama 評価 A)
