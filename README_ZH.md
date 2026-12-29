@@ -36,11 +36,11 @@
 
 | 平台 | 模式 | 主要交易对 | 核心参数与费用 | 中文/英文入口 |
 |---|---|---|---|---|
-| **QFEX** | Smart Taker / 0% 挂单 | US500, US100, GOLD, SILVER, COPPER, BRENT, SNDK | 一键 0 Gas 钱包签名授权，30 日滚动等级可降至 **0% 挂单手续费**，近 7 天 US500 实盘 CPM 约 $20/M（0% 等级低至 ~$6/M），每周 10% Vesper 返佣奖池 | [QFEX 中文交易台](https://sypherscore.com/vesper/qfex?lang=zh-Hans) · [QFEX 刷量教程](https://sypherscore.com/zh/how-to-farm-qfex) · [QFEX 机器人](https://sypherscore.com/zh/qfex-trading-bot) · [真实磨损基准](https://sypherscore.com/zh/qfex-cost-benchmark) |
+| **QFEX** | Fast Tier Climb & Smart Taker | US500, US100, GOLD, SILVER, COPPER, BRENT, SNDK | 一键 0 Gas 钱包授权，新增 `Fast Tier Climb`（SNDK 5x 权重升 Tier 4 约 $89-$104 vs US500 约 $1,030）、`All hours 24/7` / `Cheap hours only` 时段切换，Tier 1 / Growth Mode 享 **0% 挂单费**，每周四 10% Vesper 收益奖池 | [Fast Climb 交易台](https://sypherscore.com/vesper/qfex?mode=climb&lang=zh-Hans) · [Tier 5 计算器](https://sypherscore.com/zh/qfex-tier-5-fast-track) · [QFEX 刷量教程](https://sypherscore.com/zh/how-to-farm-qfex) · [QFEX 机器人](https://sypherscore.com/zh/qfex-trading-bot) |
 | **Imperial V2 (Solana)** | 单账户对冲组合 & Legatus | US500+SPY, US100+QQQ, XAU+PAXG | **$25 保证金 (20x，约 $34.25 USDC)** 即可启动，近 7 天成交 **$4,810 万**（12 月 27 日单日 $965 万新高），固定 **1 bps (0.01%)** 手续费，同步参与三大奖池（主池 + Legatus + Maelstrom $25K/日） | [Imperial V2 中文交易台](https://sypherscore.com/vesper/imperial?lang=zh-Hans) · [赛季计算器](https://sypherscore.com/zh/imperial-season-1-airdrop-calculator) · [Imperial 机器人](https://sypherscore.com/zh/imperial-trading-bot) |
 | **Ondo Perps** | LUMEN (经典 / 成交+流动性) | 美股、指数、大宗商品、加密资产 | 经典模式单会话最多同时跑 3 个交易对；成交+流动性模式兼顾交易量与盘口挂单奖励，每周 5M Ondo 积分池 | [Ondo 交易机器人](https://sypherscore.com/zh/ondo-perps-trading-bot) · [Ondo LUMEN 教程](https://sypherscore.com/vesper/guide/lumen) · [Ondo 流动性机器人](https://sypherscore.com/zh/ondo-liquidity-rewards-bot) |
 | **PopDEX** | Trading Cup 自动模式 & 多币种做市 | BTC, ETH, US500, US100 | POP Into 2027 交易大赛官方合作伙伴，**$15 USDT 起步 · 0 Gas**，近 7 天成交 **$2,010 万**，**$320K MegaPop** 奖池 100% 计入有效量（个人 API 脚本不计入），邀请码 `SYPHER` 享 20% 手续费折扣 | [大赛指南](https://sypherscore.com/vesper/guide/popdex-cup) · [PopDEX 中文交易台](https://sypherscore.com/pilot/vesper/popdex/app?lang=zh-Hans) · [PopDEX 机器人](https://sypherscore.com/zh/popdex-trading-bot) |
-| **Entropy / Arcus / TxFlow / Perpl** | ATMOS / Cypher / Maker | Hyperliquid HIP-3、主流币与美股合约 | 仅交易权限密钥授权，独立 CPM 追踪与一键平仓停止 | [所有平台目录](https://sypherscore.com/vesper-venues) |
+| **Entropy / Arcus / TxFlow** | ATMOS / Cypher / Maker | Hyperliquid HIP-3、主流币与美股合约 | 仅交易权限密钥授权，独立 CPM 追踪与一键平仓停止 | [所有平台目录](https://sypherscore.com/vesper-venues) |
 
 ### 跨平台 Delta 中性对冲模式
 

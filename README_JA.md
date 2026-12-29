@@ -12,8 +12,9 @@ English: [README.md](README.md) | 简体中文: [README_ZH.md](README_ZH.md) | �
 ## 日本語公式ガイド (sypherscore.com)
 
 - [Vesper 日本語メインハブ (月額$0・非カストディアル)](https://sypherscore.com/ja/vesper)
+- [QFEX Fast Tier Climb 日本語計算機 (Tier 5 -> Tier 4 攻略)](https://sypherscore.com/ja/qfex-tier-5-fast-track)
 - [QFEX 自動売買ボット日本語ガイド (206,974 ラウンド実測 CPM)](https://sypherscore.com/ja/qfex-trading-bot)
-- [PopDEX $124K トレーディングカップ日本語ガイド (コード SYPHER 20% 割引)](https://sypherscore.com/ja/popdex-trading-bot)
+- [PopDEX $320K MegaPop トレーディングカップ日本語ガイド (コード SYPHER 20% 割引)](https://sypherscore.com/ja/popdex-trading-bot)
 - [Vesper vs Atoma・Tread.fi・Hummingbot 日本語比較 ($50 から)](https://sypherscore.com/ja/atoma-alternative)
 
 ## 主要 Perp DEX 自動売買ボット実測比較 (2026)
@@ -39,9 +40,10 @@ English: [README.md](README.md) | 简体中文: [README_ZH.md](README_ZH.md) | �
    米国株・指数・貴金属の無期限先物 18 ペアを 24/7 自動両建てヘッジ。Lighter 標準口座は手数料 0%、Hyperliquid は 0.2 bp ビルダー手数料のみで $50 から稼働可能。
    詳細ガイド (日本語): https://sypherscore.com/ja/vesper-axis-trading-bot
 
-2. **QFEX 24/7 米国株・コモディティ無期限先物 (Smart Taker / 0% メイカーティア)**
-   30 日累計出来高でメイカー手数料 0% に到達可能。US500 の実測 CPM は約 $24〜$48 / $1M 水準、毎週 10% の Vesper リベートプールにも対応。新規 Tier 5 アカウントは SNDK (メイカー 0% / テイカー 5 倍加点) を使うと Tier 4 到達コストを大幅に抑えられます。
-   QFEX デスク: https://sypherscore.com/vesper/qfex?lang=ja
+2. **QFEX 24/7 米国株・コモディティ無期限先物 (Fast Tier Climb / 0% メイカー)**
+   新規 Tier 5 アカウント向けのガイド付き `Fast Tier Climb` (`/vesper/qfex?mode=climb`) では、5 倍加点の SNDK を使うことで Tier 4 到達コストを約 $89-$104 に抑えられます (US500 単体比約 $1,030)。`All hours 24/7` / `Cheap hours only` 切り替えと毎週木曜日の 10% リワードプールに対応。
+   Fast Tier Climb: https://sypherscore.com/vesper/qfex?mode=climb&lang=ja
+   Tier 5 計算機 (日本語): https://sypherscore.com/ja/qfex-tier-5-fast-track
    QFEX ガイド (日本語): https://sypherscore.com/ja/qfex-trading-bot
    動画ガイド: https://youtu.be/HV-jIxSn_So
 

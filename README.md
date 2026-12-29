@@ -34,14 +34,13 @@ Ranked in the top 20 globally among perpetual trading interfaces on [DeFiLlama](
 
 | Venue | Mode | Markets | Key Details | Guide |
 |---|---|---|---|---|
-| **QFEX** | Smart Taker | US500, US100, GOLD, SILVER, COPPER, BRENT, SNDK | Smart / More / Max levels, `Cheap hours only` filter, rolling 30-day fee tier down to 0% maker, Weekly Reward Pool (10% of Vesper QFEX fee revenue: 60% Top 5, 40% cashback to all other participants) | [QFEX Trading Desk](https://sypherscore.com/vesper/qfex) · [QFEX Guide](https://sypherscore.com/vesper/guide/qfex) · [Reward Pool](https://sypherscore.com/vesper/reward-pool) |
+| **QFEX** | Fast Tier Climb & Smart Taker | US500, US100, GOLD, SILVER, COPPER, BRENT, SNDK | Guided `Fast Tier Climb` (`/vesper/qfex?mode=climb`, SNDK 5x weight -> Tier 4 in ~$89-$104 vs ~$1,030 on US500), `All hours 24/7` vs `Cheap hours only` schedule, `Live tuning`, 0% maker at Tier 1 / Growth Mode, Weekly Reward Pool (10% of Vesper QFEX revenue every Thursday) | [QFEX Fast Climb](https://sypherscore.com/vesper/qfex?mode=climb) · [Tier 5 Calculator](https://sypherscore.com/qfex-tier-5-fast-track) · [Fast Climb Math](./guides/qfex-fast-tier-climb.md) · [QFEX Guide](https://sypherscore.com/vesper/guide/qfex) |
 | **Imperial V2** (Solana) | Hedged Pairs & Legatus | US500+SPY, US100+QQQ, XAU+PAXG, BTC+ETH | Opposing legs on two related contracts inside one Solana account (1 bps venue fee), **$48.1M last 7d** ($9.65M single-day record Dec 27), 3 simultaneous pools: Main + Legatus (+0.25x at $250K up to +10x) + Maelstrom ($25K/day) | [Imperial V2 Desk](https://sypherscore.com/vesper/imperial) · [Imperial Bot](https://sypherscore.com/imperial-trading-bot) · [Season 1 Calculator](https://sypherscore.com/imperial-season-1-airdrop-calculator) · [Guide](https://sypherscore.com/vesper/guide/imperial-legatus) |
 | **Ondo Perps** | LUMEN (Classic / Volume + Liquidity) | Equities, indices, commodities, crypto | Classic runs up to 3 volume markets; Volume + Liquidity runs 1 volume market + 1 to 2 resting liquidity markets | [LUMEN Bot](https://sypherscore.com/ondo-perps-trading-bot) · [LUMEN Guide](https://sypherscore.com/vesper/guide/lumen) · [Ondo Rewards](https://sypherscore.com/ondo-perps-rewards) |
 | **PopDEX** | Trading Cup Auto-Pilot & Classic Maker | BTC, ETH, US500, US100 | Official Trading Partner for POP Into 2027 Trading Cup (Dec 14, 2026 to Jan 11, 2027): starts from **$15 USDT min** with **$0 gas**, **$20.1M last 7d**, **$320K MegaPop** + stackable Cup pools, 100% counted (personal scripts excluded), code `SYPHER` gives 20% off fees | [Trading Cup Guide](https://sypherscore.com/vesper/guide/popdex-cup) · [Cup Cabinet](https://sypherscore.com/pilot/vesper/popdex/app) · [Classic Guide](https://sypherscore.com/vesper/guide/popdex) |
 | **TxFlow** | TxFlow Maker | Up to 3 TxFlow markets per session | Two-sided maker quoting from one account, per-market Stop, funding tracked separately | [TxFlow Maker Guide](https://sypherscore.com/vesper/guide/txflow-mm) |
 | **Entropy** (Hyperliquid HIP-3) | ATMOS / Manual | ANTH, SNDK and supported HIP-3 markets | Trade-only authorization on your Hyperliquid account with CPM and fill tracking | [ATMOS Guide](https://sypherscore.com/vesper/guide/exite) · [Manual Guide](https://sypherscore.com/vesper/guide/entropy) |
 | **Arcus** | Cypher | BTC and supported Arcus markets | Single-venue automated maker quoting with inventory-aware exits | [Cypher Guide](https://sypherscore.com/vesper/guide/cypher) |
-| **Perpl** | Perpl Maker | Supported Perpl markets | Delegated trading key, two-sided quoting | [Perpl Guide](https://sypherscore.com/vesper/guide/perpl) |
 | **Phoenix** / **BULK** | Pilot Modes | Solana perpetuals | Available via Vesper Pilot connection | [Venues Index](https://sypherscore.com/vesper-venues) |
 
 ### Paired / Delta-Neutral Modes
@@ -54,8 +53,6 @@ Ranked in the top 20 globally among perpetual trading interfaces on [DeFiLlama](
 | **Arcus × RISEx** | Arcus | RISEx | Shared markets from one wallet with separate USDC margin | [Arcus × RISEx Guide](https://sypherscore.com/vesper/guide/dn-risex) |
 | **DN TxFlow** | TxFlow | Arcus | Shared stocks, indices & commodities (NVDA, SPY, GLD, etc.) | [DN TxFlow Guide](https://sypherscore.com/vesper/guide/dn-txflow) |
 | **Ondo × Ondo** | Ondo Account A | Ondo Account B | Same enabled Ondo market across two accounts | [Ondo × Ondo Guide](https://sypherscore.com/vesper/guide/ondo-ondo) |
-| **Perpl × Ondo** | Perpl | Ondo | BTC paired workflow | [Perpl × Ondo Guide](https://sypherscore.com/vesper/guide/perpl-ondo) |
-| **Perpl × Lighter** | Perpl | Lighter | BTC, SOL | [Perpl × Lighter Guide](https://sypherscore.com/vesper/guide/dn) |
 
 Full guide library (English, Русский, 中文, 한국어, Español, Português): **https://sypherscore.com/vesper/guides**
 

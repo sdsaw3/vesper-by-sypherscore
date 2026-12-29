@@ -34,11 +34,11 @@
 
 | 거래소 | 모드 | 주요 시장 | 핵심 특징 | 가이드 |
 |---|---|---|---|---|
-| **QFEX** | Smart Taker / 0% 메이커 | US500, US100, GOLD, SILVER, COPPER, BRENT, SNDK | 원클릭 0가스 지갑 연동, 30일 누적 기준 **0% 메이커 수수료**, 최근 7일 US500 실전 CPM 약 $20/1M(0% 등급 기준 ~$6/1M 수준), 주간 리워드 풀(Vesper QFEX 수수료 수익의 10% 배분) | [QFEX 한국어 데스크](https://sypherscore.com/vesper/qfex?lang=ko) · [QFEX 거래 봇](https://sypherscore.com/ko/qfex-trading-bot) · [비용 벤치마크](https://sypherscore.com/qfex-cost-benchmark) |
+| **QFEX** | Fast Tier Climb & Smart Taker | US500, US100, GOLD, SILVER, COPPER, BRENT, SNDK | 원클릭 0가스 지갑 연동, `Fast Tier Climb` (`SNDK 5x` 가중치로 티어4 도달 예상 ~$89~$104 vs US500 ~$1,030), `All hours 24/7` / `Cheap hours only` 스케줄, 0% 메이커 등급, 주간 리워드 풀(Vesper QFEX 수익의 10% 목요일 배분) | [Fast Tier Climb](https://sypherscore.com/vesper/qfex?mode=climb&lang=ko) · [티어5 계산기](https://sypherscore.com/ko/qfex-tier-5-fast-track) · [QFEX 거래 봇](https://sypherscore.com/ko/qfex-trading-bot) · [계산 가이드](./guides/qfex-fast-tier-climb.md) |
 | **PopDEX** | 트레이딩 컵 오토파일럿 & 멀티마켓 메이커 | BTC, ETH, US500, US100 | POP Into 2027 공식 파트너, **$15 USDT부터 시작 · 0가스**, 최근 7일 $2,010만 거래량, **$320K MegaPop** + 컵 상금 풀 100% 집계(개인 API 스크립트 제외), 코드 `SYPHER` 수수료 20% 할인 | [PopDEX 컵 가이드](https://sypherscore.com/vesper/guide/popdex-cup) · [PopDEX 한국어 데스크](https://sypherscore.com/pilot/vesper/popdex/app?lang=ko) · [PopDEX 봇](https://sypherscore.com/ko/popdex-trading-bot) |
 | **Imperial V2 (Solana)** | 단일 계정 헤지 페어 & Legatus | US500+SPY, US100+QQQ, XAU+PAXG | **$25 마진(20배, 약 $34.25 USDC)**부터 시작, 최근 7일 **$4,810만**(12월 27일 단일 일 $965만 신기록), 고정 **1 bps (0.01%)** 수수료, 3개 리워드 풀 동시 참여(메인 + Legatus + Maelstrom $25K/일) | [Imperial V2 한국어 데스크](https://sypherscore.com/vesper/imperial?lang=ko) · [시즌 1 계산기](https://sypherscore.com/ko/imperial-season-1-airdrop-calculator) · [Imperial 봇](https://sypherscore.com/imperial-trading-bot) |
 | **Ondo Perps** | LUMEN (Classic / Volume + Liquidity) | 미국 주식, 지수, 원자재, 크립토 | 단일 세션 최대 3개 시장 동시 운영 및 호가창 유동성 보상 연계 | [LUMEN 가이드](https://sypherscore.com/vesper/guide/lumen) |
-| **Entropy / Arcus / TxFlow / Perpl** | ATMOS / Cypher / Maker | Hyperliquid HIP-3, 크립토 및 주식 퍼프 | 거래 전용 키 승인, 실시간 CPM 추적, 원클릭 전량 청산 중지 | [전체 거래소 디렉토리](https://sypherscore.com/vesper-venues) |
+| **Entropy / Arcus / TxFlow** | ATMOS / Cypher / Maker | Hyperliquid HIP-3, 크립토 및 주식 퍼프 | 거래 전용 키 승인, 실시간 CPM 추적, 원클릭 전량 청산 중지 | [전체 거래소 디렉토리](https://sypherscore.com/vesper-venues) |
 
 ### 크로스 거래소 델타 중립 모드
 
@@ -53,7 +53,7 @@
 - **한국어 YouTube 실측 비교 (24시간 미국 주식 무기한 선물 그리드 & 자동매매 4곳 비교 2026: QFEX vs Imperial V2 vs Ondo vs AXIS):** https://youtu.be/iQ0zGB3RUdg
 - **한국어 YouTube Short (월 $149 구독료 대신 $0, QFEX $24/1M, AXIS $50 시작):** https://youtube.com/shorts/6WbPvBgiWXY
 - **Vesper vs Atoma vs Tread.fi vs Hummingbot 2026 비교 (비용, 수탁 구조, 최소 자본):** https://youtu.be/MwrpGs6nm70
-- **PopDEX $124K 트레이딩 컵 및 TxFlow 메이커 봇 가이드 (코드 SYPHER 20% 할인):** https://youtu.be/AI-1tBPo7S0
+- **PopDEX $320K MegaPop 트레이딩 컵 및 TxFlow 메이커 봇 가이드 (코드 SYPHER 20% 할인):** https://youtu.be/AI-1tBPo7S0
 - **QFEX 0% 메이커 등급 및 실전 비용 벤치마크 가이드:** https://youtu.be/HV-jIxSn_So
 - **Imperial Solana 1 bps 수수료 및 Legatus 가이드:** https://youtu.be/YLbYIbTf1CY
 - **오픈소스 Python CPM 감사 스크립트:** [qfex_cpm_audit.py](./tools/qfex_cpm_audit.py) · [imperial_legatus_calc.py](./tools/imperial_legatus_calc.py)
