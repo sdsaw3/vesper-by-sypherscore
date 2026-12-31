@@ -17,6 +17,8 @@
   <a href="https://sypherscore.com/best-perp-dex-airdrop-farming-bots">Bot Comparison</a> ·
   <a href="https://sypherscore.com/qfex-cost-benchmark">QFEX Cost Benchmark</a> ·
   <a href="https://x.com/Vesper_mm">X</a> ·
+  <a href="https://www.youtube.com/@Vesper_mm">YouTube</a> ·
+  <a href="https://pypi.org/project/vesper-sypherscore-mcp/">PyPI MCP</a> ·
   <a href="https://t.me/sypherscore">Telegram</a> ·
   <a href="https://discord.gg/2q74j5faJv">Discord</a> ·
   <a href="https://www.producthunt.com/products/vesper-by-sypherscore">Product Hunt</a>
