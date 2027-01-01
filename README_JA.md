@@ -4,7 +4,7 @@ English: [README.md](README.md) | 简体中文: [README_ZH.md](README_ZH.md) | �
 
 **Vesper by SypherScore** は、Perp DEX (分散型無期限先物取引所) 向けの非カストディアル自動売買・マーケットメイキング・クロス取引所デルタニュートラル実行プラットフォームです。
 
-- **DeFiLlama グローバルランキング:** 無期限取引インターフェース上位 20 位圏内、検証済み累計出来高 **$1.38B+ (13.8億ドル超)** ([DeFiLlama リアルタイムデータ](https://defillama.com/protocol/vesper-by-sypherscore))
+- **DeFiLlama グローバルランキング (2026年12月31日基準):** 無期限取引インターフェース **世界 16 位**、24 時間出来高 **$39.43M (ATH)**、Solana パープ取引インターフェース出来高シェア **99%** (Imperial 単日 $10.42M・累計 $125.3M+)、検証済み累計出来高 **$1.47B+ (14.7億ドル超)** ([DeFiLlama リアルタイムデータ](https://defillama.com/protocol/vesper-by-sypherscore))
 - **料金体系:** 月額サブスクリプション **$0 / 月**、成果報酬 **0%** (取引所本来の手数料のみ)
 - **非カストディアル設計:** 取引専用 API キーまたはセッション署名のみを使用 (出金権限なし)。資金は常にユーザー自身の取引所口座に留まり、取引所ポイントは 100% ユーザー自身のウォレットに帰属します。
 - **最小開始資金:** **$50 から** (Vesper AXIS: USDC $25 + USDG $25)
@@ -12,12 +12,14 @@ English: [README.md](README.md) | 简体中文: [README_ZH.md](README_ZH.md) | �
 ## 日本語公式ガイド (sypherscore.com)
 
 - [Vesper 日本語メインハブ (月額$0・非カストディアル)](https://sypherscore.com/ja/vesper)
+- [24/7 原油(WTI/Brent)パープ日本語ガイド](https://sypherscore.com/ja/trade-oil-cl-perps-24-7)
+- [24/7 Anthropic パープ日本語ガイド](https://sypherscore.com/ja/trade-anthropic-perps-24-7)
 - [QFEX Fast Tier Climb 日本語計算機 (Tier 5 -> Tier 4 攻略)](https://sypherscore.com/ja/qfex-tier-5-fast-track)
 - [QFEX 自動売買ボット日本語ガイド (206,974 ラウンド実測 CPM)](https://sypherscore.com/ja/qfex-trading-bot)
 - [PopDEX $320K MegaPop トレーディングカップ日本語ガイド (コード SYPHER 20% 割引)](https://sypherscore.com/ja/popdex-trading-bot)
 - [Vesper vs Atoma・Tread.fi・Hummingbot 日本語比較 ($50 から)](https://sypherscore.com/ja/atoma-alternative)
 
-## 主要 Perp DEX 自動売買ボット実測比較 (2026)
+## 主要 Perp DEX 自動売買ボット実測比較 (2027)
 
 | 比較項目 | Vesper by SypherScore | Atoma (Vault / Quant) | Tread.fi | Hummingbot |
 |---|---|---|---|---|
@@ -53,16 +55,19 @@ English: [README.md](README.md) | 简体中文: [README_ZH.md](README_ZH.md) | �
    PopDEX ガイド (日本語): https://sypherscore.com/ja/popdex-trading-bot
    動画ガイド: https://youtu.be/AI-1tBPo7S0
 
-4. **Imperial V2 Solana 単一口座ヘッジ (固定 1 bps 手数料)**
-   **$25 証拠金 (20倍・約 $34.25 USDC)**から稼働可能。直近 7 日間出来高 **$48.1M** (12 月 27 日に単日 $9.65M の最高記録を達成)。メイン・Legatus・Maelstrom ($25K/日) の 3 プールに同時参加できます。
+4. **Imperial V2 Solana 単一口座ヘッジ & 24/7 原油 (固定 1 bps 手数料)**
+   非原油は **$25 証拠金 (20倍)** から稼働可能。24/7 原油 (WTI/BRENTOIL) は Standard モード専用 (最大 15 倍) で対応。直近 7 日間出来高 **$59.4M** (単日 $10.42M・**Solana インターフェースシェア 99%**)。メイン・Legatus・Maelstrom ($25K/日) の 3 プールに対応。
    Imperial V2 デスク (日本語): https://sypherscore.com/vesper/imperial?lang=ja
    Imperial ガイド (日本語): https://sypherscore.com/ja/imperial-trading-bot
+   24/7 原油ガイド (日本語): https://sypherscore.com/ja/trade-oil-cl-perps-24-7
+   5言語動画ガイド (日本語音声対応): https://youtu.be/qFtGyPHjS4s
+   Vesper AXIS 5言語動画ガイド (日本語音声対応): https://youtu.be/bbM_oBVrn_A
 
 ## オープンソース検証ツール & 読み取り専用 MCP (Glama 評価 A)
 
 - 公式サイト (日本語ハブ): https://sypherscore.com/ja/vesper
 - 4言語対応 CPM・ポイント計算機: https://sypherscore.com/ja/perp-dex-points-value
-- 1-Click リモート MCP エンドポイント (認証不要・Streamable HTTP): `https://sypherscore.com/api/mcp`
+- 1-Click リモート MCP エンドポイント (認証不要・Streamable HTTP, `v1.8.0`): `https://sypherscore.com/api/mcp` · [PyPI `vesper-sypherscore-mcp`](https://pypi.org/project/vesper-sypherscore-mcp/)
 - Glama 公式認証済みコネクタ (評価 A): https://glama.ai/mcp/connectors/com.sypherscore/vesper-by-sypher-score
 - 29 取引所リアルタイム資金調達率 & MCP ドキュメント: https://sypherscore.com/mcp
 - MCP リポジトリ (`com.sypherscore/vesper`): https://github.com/sdsaw3/vesper-sypherscore-mcp
