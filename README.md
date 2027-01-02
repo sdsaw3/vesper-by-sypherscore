@@ -1,5 +1,5 @@
 
-**DeFiLlama Interface Ranking (Dec 31, 2026):** Vesper by SypherScore ranks **#16 globally** among perpetual trading interfaces at **$39.43M 24h volume** (**$179.98M** 7d, **$449.2M** 30d, **$804.91M** DeFiLlama cumulative, ahead of Axiom at $12.17M, Tread.fi at $3.76M, and Based at $3.44M) and drives **99% of Solana perp interface volume** on [DeFiLlama](https://defillama.com/protocols/interface/solana), with **$1.47B+** combined volume across tracked Vesper venues.
+**DeFiLlama Interface Ranking (Dec 31, 2026):** Vesper by SypherScore ranks **#16 globally** among perpetual trading interfaces at **$39.43M 24h volume** (**$179.98M** 7d, **$449.2M** 30d, **$1.879B+** DeFiLlama cumulative, ahead of Axiom at $12.17M, Tread.fi at $3.76M, and Based at $3.44M) and drives **99% of Solana perp interface volume** on [DeFiLlama](https://defillama.com/protocols/interface/solana), with **$1.47B+** combined volume across tracked Vesper venues.
 
 <p align="center">
   <img src="assets/vesper-logo.png" width="96" alt="Vesper">
@@ -28,7 +28,7 @@
 
 **Vesper by SypherScore** runs automated market-making, Smart Taker, and paired delta-neutral strategies directly on your own perpetual exchange account. You connect a wallet, approve a trade-only session/API key (no withdrawal permissions), pick a venue and mode, and press Start.
 
-Ranked **#16 globally** among perpetual trading interfaces on [DeFiLlama](https://defillama.com/protocol/vesper-by-sypherscore) (**$39.43M** 24h volume, **$804.91M** DeFiLlama cumulative, **$1.47B+** tracked combined notional across **10 venues**, including **$773.0M+** on QFEX with **$91.5M** 7d, **$125.3M+** on Imperial Solana with **$59.4M** 7d and **99%** Solana interface share, and **$79.0M+** on PopDEX).
+Ranked **#16 globally** among perpetual trading interfaces on [DeFiLlama](https://defillama.com/protocol/vesper-by-sypherscore) (**$39.43M** 24h volume, **$1.879B+** DeFiLlama cumulative, **$1.47B+** tracked combined notional across **10 venues**, including **$773.0M+** on QFEX with **$91.5M** 7d, **$125.3M+** on Imperial Solana with **$59.4M** 7d and **99%** Solana interface share, and **$79.0M+** on PopDEX).
 
 ## Supported Venues & Modes
 
@@ -149,9 +149,12 @@ Vesper by SypherScore runs hosted in your browser with **$0 monthly subscription
 
 ## Live Verification & AI Agent Integration
 
-- [DeFiLlama live protocol volume](https://defillama.com/protocol/vesper-by-sypherscore) ($1.47B+ combined tracked volume across 10 perpetual DEX venues, $804.91M DeFiLlama cumulative, #16 global interface, MCP v1.7.0 / 10 tools, live JSON at `https://sypherscore.com/static/data/vesper-live-metrics.json`)
+- [DeFiLlama live protocol volume](https://defillama.com/protocol/vesper-by-sypherscore) ($1.47B+ combined tracked volume across 10 perpetual DEX venues, $1.879B+ DeFiLlama cumulative, #16 global interface, MCP v1.8.1 / 10 tools, live JSON at `https://sypherscore.com/static/data/vesper-live-metrics.json`)
 - Official MCP Registry server `com.sypherscore/vesper` ([MCP overview](https://sypherscore.com/mcp) · [GitHub MCP repo](https://github.com/sdsaw3/vesper-sypherscore-mcp) · [llms.txt](https://sypherscore.com/llms.txt))
 - [How Non-Custodial Perpetual DEX Bots Actually Reach Near $0/M Cost (Medium)](https://medium.com/@vesper_mm/how-non-custodial-perpetual-dex-bots-actually-reach-near-0-m-cost-hyperliquid-hip-3-lighter-rh-91188bc1e984)
 
 ## Guides & Research
 - [Automated Delta-Neutral on Imperial Perps (Solana): Legatus Math, 3 Reward Pools, and Imperial V2](guides/imperial-v2-delta-neutral-solana.md) (Dec 26, 2026)
+
+## Open Weekly Execution Cost Index
+- Live benchmark table, CSV and JSON across 8 perpetual DEXs: https://sypherscore.com/perp-dex-cost-index

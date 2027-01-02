@@ -67,7 +67,7 @@ English: [README.md](README.md) | 简体中文: [README_ZH.md](README_ZH.md) | �
 
 - 公式サイト (日本語ハブ): https://sypherscore.com/ja/vesper
 - 4言語対応 CPM・ポイント計算機: https://sypherscore.com/ja/perp-dex-points-value
-- 1-Click リモート MCP エンドポイント (認証不要・Streamable HTTP, `v1.8.0`): `https://sypherscore.com/api/mcp` · [PyPI `vesper-sypherscore-mcp`](https://pypi.org/project/vesper-sypherscore-mcp/)
+- 1-Click リモート MCP エンドポイント (認証不要・Streamable HTTP, `v1.8.1`): `https://sypherscore.com/api/mcp` · [PyPI `vesper-sypherscore-mcp`](https://pypi.org/project/vesper-sypherscore-mcp/)
 - Glama 公式認証済みコネクタ (評価 A): https://glama.ai/mcp/connectors/com.sypherscore/vesper-by-sypher-score
 - 29 取引所リアルタイム資金調達率 & MCP ドキュメント: https://sypherscore.com/mcp
 - MCP リポジトリ (`com.sypherscore/vesper`): https://github.com/sdsaw3/vesper-sypherscore-mcp
